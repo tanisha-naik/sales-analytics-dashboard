@@ -1,0 +1,1219 @@
+order_item_id,order_id,order_date,status,customer_id,customer_name,city,product_id,product_name,category,quantity,unit_price,revenue,cost,profit
+1,1,2026-01-02,Delivered,3,Maya Reed,London,9,Leather Loafers,Footwear,1,340,340,140,200
+2,2,2026-01-02,Delivered,1,Eli Cole,London,3,Gold Earrings,Accessories,1,250,250,80,170
+3,3,2026-01-03,Cancelled,3,Maya Reed,London,10,Pearl Necklace,Accessories,1,180,180,60,120
+4,4,2026-01-03,Delivered,3,Maya Reed,London,10,Pearl Necklace,Accessories,2,180,360,120,240
+5,5,2026-01-03,Delivered,1,Eli Cole,London,9,Leather Loafers,Footwear,1,340,340,140,200
+6,5,2026-01-03,Delivered,1,Eli Cole,London,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+7,6,2026-01-03,Delivered,3,Maya Reed,London,4,Cashmere Knit,Knitwear,1,365,365,150,215
+8,7,2026-01-03,Delivered,3,Maya Reed,London,3,Gold Earrings,Accessories,1,250,250,80,170
+9,7,2026-01-03,Delivered,3,Maya Reed,London,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+10,8,2026-01-04,Delivered,11,Liam Shaw,Milan,4,Cashmere Knit,Knitwear,2,365,730,300,430
+11,8,2026-01-04,Delivered,11,Liam Shaw,Milan,6,Wool Trench Coat,Outerwear,1,620,620,280,340
+12,8,2026-01-04,Delivered,11,Liam Shaw,Milan,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+13,9,2026-01-04,Delivered,1,Eli Cole,London,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+14,9,2026-01-04,Delivered,1,Eli Cole,London,4,Cashmere Knit,Knitwear,1,365,365,150,215
+15,10,2026-01-05,Cancelled,1,Eli Cole,London,1,Aura Silk Dress,Dresses,1,430,430,190,240
+16,10,2026-01-05,Cancelled,1,Eli Cole,London,3,Gold Earrings,Accessories,1,250,250,80,170
+17,11,2026-01-06,Delivered,11,Liam Shaw,Milan,9,Leather Loafers,Footwear,1,340,340,140,200
+18,12,2026-01-07,Delivered,11,Liam Shaw,Milan,6,Wool Trench Coat,Outerwear,2,620,1240,560,680
+19,13,2026-01-07,Delivered,11,Liam Shaw,Milan,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+20,14,2026-01-07,Delivered,3,Maya Reed,London,1,Aura Silk Dress,Dresses,2,430,860,380,480
+21,15,2026-01-10,Delivered,23,Omar Blake,Milan,8,Satin Slip Top,Tops,1,140,140,50,90
+22,15,2026-01-10,Delivered,23,Omar Blake,Milan,1,Aura Silk Dress,Dresses,1,430,430,190,240
+23,16,2026-01-11,Delivered,3,Maya Reed,London,2,Linen Blazer,Outerwear,2,290,580,240,340
+24,16,2026-01-11,Delivered,3,Maya Reed,London,4,Cashmere Knit,Knitwear,1,365,365,150,215
+25,17,2026-01-12,Cancelled,14,Dana Blake,NYC,1,Aura Silk Dress,Dresses,1,430,430,190,240
+26,17,2026-01-12,Cancelled,14,Dana Blake,NYC,4,Cashmere Knit,Knitwear,1,365,365,150,215
+27,18,2026-01-12,Delivered,1,Eli Cole,London,9,Leather Loafers,Footwear,1,340,340,140,200
+28,19,2026-01-13,Delivered,14,Dana Blake,NYC,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+29,19,2026-01-13,Delivered,14,Dana Blake,NYC,4,Cashmere Knit,Knitwear,1,365,365,150,215
+30,20,2026-01-14,Cancelled,1,Eli Cole,London,12,Silk Scarf,Accessories,1,95,95,30,65
+31,21,2026-01-14,Delivered,14,Dana Blake,NYC,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+32,21,2026-01-14,Delivered,14,Dana Blake,NYC,12,Silk Scarf,Accessories,1,95,95,30,65
+33,22,2026-01-15,Delivered,1,Eli Cole,London,6,Wool Trench Coat,Outerwear,1,620,620,280,340
+34,23,2026-01-16,Delivered,12,Kian Quinn,NYC,1,Aura Silk Dress,Dresses,2,430,860,380,480
+35,24,2026-01-16,Delivered,11,Liam Shaw,Milan,12,Silk Scarf,Accessories,1,95,95,30,65
+36,25,2026-01-17,Delivered,1,Eli Cole,London,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+37,26,2026-01-17,Delivered,25,Ines Hart,Paris,12,Silk Scarf,Accessories,1,95,95,30,65
+38,27,2026-01-18,Delivered,3,Maya Reed,London,8,Satin Slip Top,Tops,1,140,140,50,90
+39,27,2026-01-18,Delivered,3,Maya Reed,London,2,Linen Blazer,Outerwear,1,290,290,120,170
+40,27,2026-01-18,Delivered,3,Maya Reed,London,3,Gold Earrings,Accessories,1,250,250,80,170
+41,28,2026-01-18,Delivered,12,Kian Quinn,NYC,2,Linen Blazer,Outerwear,1,290,290,120,170
+42,28,2026-01-18,Delivered,12,Kian Quinn,NYC,3,Gold Earrings,Accessories,1,250,250,80,170
+43,28,2026-01-18,Delivered,12,Kian Quinn,NYC,4,Cashmere Knit,Knitwear,1,365,365,150,215
+44,29,2026-01-18,Delivered,24,Nina Frost,Paris,1,Aura Silk Dress,Dresses,1,430,430,190,240
+45,29,2026-01-18,Delivered,24,Nina Frost,Paris,3,Gold Earrings,Accessories,1,250,250,80,170
+46,29,2026-01-18,Delivered,24,Nina Frost,Paris,12,Silk Scarf,Accessories,1,95,95,30,65
+47,30,2026-01-20,Delivered,11,Liam Shaw,Milan,5,Structured Bag,Bags,2,480,960,420,540
+48,31,2026-01-20,Delivered,25,Ines Hart,Paris,3,Gold Earrings,Accessories,1,250,250,80,170
+49,31,2026-01-20,Delivered,25,Ines Hart,Paris,7,Pleated Midi Skirt,Skirts,2,210,420,160,260
+50,32,2026-01-20,Delivered,14,Dana Blake,NYC,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+51,33,2026-01-20,Delivered,1,Eli Cole,London,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+52,34,2026-01-21,Delivered,5,Leo Hart,Milan,8,Satin Slip Top,Tops,1,140,140,50,90
+53,34,2026-01-21,Delivered,5,Leo Hart,Milan,4,Cashmere Knit,Knitwear,1,365,365,150,215
+54,35,2026-01-22,Delivered,23,Omar Blake,Milan,8,Satin Slip Top,Tops,1,140,140,50,90
+55,36,2026-01-22,Delivered,24,Nina Frost,Paris,3,Gold Earrings,Accessories,1,250,250,80,170
+56,37,2026-01-22,Delivered,3,Maya Reed,London,1,Aura Silk Dress,Dresses,1,430,430,190,240
+57,38,2026-01-23,Delivered,11,Liam Shaw,Milan,3,Gold Earrings,Accessories,1,250,250,80,170
+58,38,2026-01-23,Delivered,11,Liam Shaw,Milan,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+59,39,2026-01-24,Delivered,25,Ines Hart,Paris,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+60,40,2026-01-24,Delivered,12,Kian Quinn,NYC,3,Gold Earrings,Accessories,1,250,250,80,170
+61,41,2026-01-24,Delivered,12,Kian Quinn,NYC,5,Structured Bag,Bags,1,480,480,210,270
+62,41,2026-01-24,Delivered,12,Kian Quinn,NYC,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+63,42,2026-01-25,Delivered,24,Nina Frost,Paris,1,Aura Silk Dress,Dresses,1,430,430,190,240
+64,42,2026-01-25,Delivered,24,Nina Frost,Paris,10,Pearl Necklace,Accessories,1,180,180,60,120
+65,43,2026-01-25,Delivered,24,Nina Frost,Paris,4,Cashmere Knit,Knitwear,1,365,365,150,215
+66,44,2026-01-25,Delivered,25,Ines Hart,Paris,9,Leather Loafers,Footwear,1,340,340,140,200
+67,45,2026-01-26,Delivered,5,Leo Hart,Milan,9,Leather Loafers,Footwear,1,340,340,140,200
+68,46,2026-01-27,Delivered,25,Ines Hart,Paris,12,Silk Scarf,Accessories,1,95,95,30,65
+69,46,2026-01-27,Delivered,25,Ines Hart,Paris,7,Pleated Midi Skirt,Skirts,2,210,420,160,260
+70,47,2026-01-27,Delivered,24,Nina Frost,Paris,3,Gold Earrings,Accessories,1,250,250,80,170
+71,48,2026-01-28,Delivered,2,Liam Park,London,3,Gold Earrings,Accessories,1,250,250,80,170
+72,48,2026-01-28,Delivered,2,Liam Park,London,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+73,49,2026-01-28,Delivered,3,Maya Reed,London,1,Aura Silk Dress,Dresses,1,430,430,190,240
+74,49,2026-01-28,Delivered,3,Maya Reed,London,12,Silk Scarf,Accessories,1,95,95,30,65
+75,50,2026-01-28,Delivered,24,Nina Frost,Paris,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+76,50,2026-01-28,Delivered,24,Nina Frost,Paris,3,Gold Earrings,Accessories,1,250,250,80,170
+77,51,2026-01-29,Delivered,24,Nina Frost,Paris,12,Silk Scarf,Accessories,1,95,95,30,65
+78,52,2026-01-31,Delivered,24,Nina Frost,Paris,5,Structured Bag,Bags,1,480,480,210,270
+79,52,2026-01-31,Delivered,24,Nina Frost,Paris,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+80,53,2026-01-31,Delivered,6,Clara Cole,London,9,Leather Loafers,Footwear,1,340,340,140,200
+81,54,2026-02-03,Delivered,23,Omar Blake,Milan,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+82,54,2026-02-03,Delivered,23,Omar Blake,Milan,4,Cashmere Knit,Knitwear,1,365,365,150,215
+83,55,2026-02-04,Delivered,19,Nina Knox,London,1,Aura Silk Dress,Dresses,1,430,430,190,240
+84,56,2026-02-04,Cancelled,23,Omar Blake,Milan,9,Leather Loafers,Footwear,1,340,340,140,200
+85,56,2026-02-04,Cancelled,23,Omar Blake,Milan,4,Cashmere Knit,Knitwear,1,365,365,150,215
+86,57,2026-02-04,Delivered,12,Kian Quinn,NYC,1,Aura Silk Dress,Dresses,2,430,860,380,480
+87,58,2026-02-05,Delivered,5,Leo Hart,Milan,1,Aura Silk Dress,Dresses,1,430,430,190,240
+88,58,2026-02-05,Delivered,5,Leo Hart,Milan,5,Structured Bag,Bags,1,480,480,210,270
+89,59,2026-02-05,Delivered,11,Liam Shaw,Milan,9,Leather Loafers,Footwear,1,340,340,140,200
+90,60,2026-02-06,Delivered,5,Leo Hart,Milan,3,Gold Earrings,Accessories,1,250,250,80,170
+91,60,2026-02-06,Delivered,5,Leo Hart,Milan,4,Cashmere Knit,Knitwear,1,365,365,150,215
+92,61,2026-02-07,Delivered,11,Liam Shaw,Milan,4,Cashmere Knit,Knitwear,2,365,730,300,430
+93,62,2026-02-08,Delivered,14,Dana Blake,NYC,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+94,63,2026-02-09,Delivered,23,Omar Blake,Milan,10,Pearl Necklace,Accessories,1,180,180,60,120
+95,64,2026-02-09,Delivered,1,Eli Cole,London,4,Cashmere Knit,Knitwear,1,365,365,150,215
+96,65,2026-02-10,Delivered,13,Leila Bell,NYC,9,Leather Loafers,Footwear,1,340,340,140,200
+97,66,2026-02-11,Delivered,22,Lena Vale,Milan,6,Wool Trench Coat,Outerwear,1,620,620,280,340
+98,67,2026-02-12,Delivered,14,Dana Blake,NYC,3,Gold Earrings,Accessories,2,250,500,160,340
+99,68,2026-02-12,Delivered,17,Ravi Rowe,Milan,6,Wool Trench Coat,Outerwear,1,620,620,280,340
+100,69,2026-02-13,Delivered,17,Ravi Rowe,Milan,3,Gold Earrings,Accessories,1,250,250,80,170
+101,70,2026-02-13,Delivered,14,Dana Blake,NYC,2,Linen Blazer,Outerwear,1,290,290,120,170
+102,70,2026-02-13,Delivered,14,Dana Blake,NYC,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+103,71,2026-02-13,Delivered,17,Ravi Rowe,Milan,6,Wool Trench Coat,Outerwear,1,620,620,280,340
+104,71,2026-02-13,Delivered,17,Ravi Rowe,Milan,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+105,72,2026-02-14,Delivered,14,Dana Blake,NYC,8,Satin Slip Top,Tops,1,140,140,50,90
+106,72,2026-02-14,Delivered,14,Dana Blake,NYC,9,Leather Loafers,Footwear,1,340,340,140,200
+107,72,2026-02-14,Delivered,14,Dana Blake,NYC,5,Structured Bag,Bags,1,480,480,210,270
+108,73,2026-02-14,Delivered,14,Dana Blake,NYC,2,Linen Blazer,Outerwear,1,290,290,120,170
+109,74,2026-02-15,Delivered,20,Ines Cole,Paris,10,Pearl Necklace,Accessories,1,180,180,60,120
+110,74,2026-02-15,Delivered,20,Ines Cole,Paris,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+111,75,2026-02-15,Delivered,22,Lena Vale,Milan,1,Aura Silk Dress,Dresses,1,430,430,190,240
+112,75,2026-02-15,Delivered,22,Lena Vale,Milan,5,Structured Bag,Bags,1,480,480,210,270
+113,76,2026-02-15,Delivered,22,Lena Vale,Milan,5,Structured Bag,Bags,1,480,480,210,270
+114,77,2026-02-15,Delivered,16,Sofia Marsh,Milan,1,Aura Silk Dress,Dresses,1,430,430,190,240
+115,78,2026-02-16,Delivered,20,Ines Cole,Paris,9,Leather Loafers,Footwear,2,340,680,280,400
+116,78,2026-02-16,Delivered,20,Ines Cole,Paris,3,Gold Earrings,Accessories,1,250,250,80,170
+117,78,2026-02-16,Delivered,20,Ines Cole,Paris,4,Cashmere Knit,Knitwear,1,365,365,150,215
+118,79,2026-02-16,Delivered,17,Ravi Rowe,Milan,8,Satin Slip Top,Tops,1,140,140,50,90
+119,80,2026-02-18,Delivered,22,Lena Vale,Milan,2,Linen Blazer,Outerwear,1,290,290,120,170
+120,80,2026-02-18,Delivered,22,Lena Vale,Milan,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+121,81,2026-02-18,Delivered,5,Leo Hart,Milan,6,Wool Trench Coat,Outerwear,1,620,620,280,340
+122,82,2026-02-22,Delivered,3,Maya Reed,London,2,Linen Blazer,Outerwear,1,290,290,120,170
+123,83,2026-02-22,Delivered,17,Ravi Rowe,Milan,3,Gold Earrings,Accessories,1,250,250,80,170
+124,84,2026-02-23,Delivered,6,Clara Cole,London,2,Linen Blazer,Outerwear,2,290,580,240,340
+125,84,2026-02-23,Delivered,6,Clara Cole,London,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+126,84,2026-02-23,Delivered,6,Clara Cole,London,5,Structured Bag,Bags,1,480,480,210,270
+127,85,2026-02-23,Delivered,3,Maya Reed,London,8,Satin Slip Top,Tops,1,140,140,50,90
+128,86,2026-02-24,Delivered,25,Ines Hart,Paris,12,Silk Scarf,Accessories,1,95,95,30,65
+129,87,2026-02-24,Delivered,18,Anya Rhodes,Milan,1,Aura Silk Dress,Dresses,1,430,430,190,240
+130,87,2026-02-24,Delivered,18,Anya Rhodes,Milan,5,Structured Bag,Bags,1,480,480,210,270
+131,88,2026-02-25,Delivered,24,Nina Frost,Paris,2,Linen Blazer,Outerwear,1,290,290,120,170
+132,89,2026-02-26,Delivered,24,Nina Frost,Paris,8,Satin Slip Top,Tops,1,140,140,50,90
+133,89,2026-02-26,Delivered,24,Nina Frost,Paris,9,Leather Loafers,Footwear,2,340,680,280,400
+134,89,2026-02-26,Delivered,24,Nina Frost,Paris,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+135,90,2026-02-26,Delivered,1,Eli Cole,London,12,Silk Scarf,Accessories,1,95,95,30,65
+136,91,2026-02-26,Delivered,16,Sofia Marsh,Milan,9,Leather Loafers,Footwear,1,340,340,140,200
+137,91,2026-02-26,Delivered,16,Sofia Marsh,Milan,10,Pearl Necklace,Accessories,1,180,180,60,120
+138,92,2026-02-27,Delivered,24,Nina Frost,Paris,1,Aura Silk Dress,Dresses,1,430,430,190,240
+139,93,2026-02-27,Delivered,15,Nina Cole,Berlin,6,Wool Trench Coat,Outerwear,1,620,620,280,340
+140,94,2026-02-28,Delivered,16,Sofia Marsh,Milan,9,Leather Loafers,Footwear,1,340,340,140,200
+141,95,2026-02-28,Cancelled,21,Nina Bell,London,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+142,96,2026-02-28,Delivered,13,Leila Bell,NYC,5,Structured Bag,Bags,1,480,480,210,270
+143,96,2026-02-28,Delivered,13,Leila Bell,NYC,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+144,97,2026-02-28,Delivered,17,Ravi Rowe,Milan,12,Silk Scarf,Accessories,1,95,95,30,65
+145,98,2026-03-01,Delivered,3,Maya Reed,London,1,Aura Silk Dress,Dresses,1,430,430,190,240
+146,98,2026-03-01,Delivered,3,Maya Reed,London,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+147,99,2026-03-02,Delivered,24,Nina Frost,Paris,9,Leather Loafers,Footwear,1,340,340,140,200
+148,100,2026-03-02,Cancelled,14,Dana Blake,NYC,4,Cashmere Knit,Knitwear,1,365,365,150,215
+149,101,2026-03-02,Delivered,19,Nina Knox,London,4,Cashmere Knit,Knitwear,2,365,730,300,430
+150,101,2026-03-02,Delivered,19,Nina Knox,London,5,Structured Bag,Bags,2,480,960,420,540
+151,101,2026-03-02,Delivered,19,Nina Knox,London,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+152,102,2026-03-04,Delivered,18,Anya Rhodes,Milan,1,Aura Silk Dress,Dresses,1,430,430,190,240
+153,103,2026-03-04,Delivered,22,Lena Vale,Milan,10,Pearl Necklace,Accessories,1,180,180,60,120
+154,104,2026-03-05,Delivered,13,Leila Bell,NYC,3,Gold Earrings,Accessories,1,250,250,80,170
+155,105,2026-03-05,Cancelled,62,Eli Park,London,10,Pearl Necklace,Accessories,2,180,360,120,240
+156,106,2026-03-06,Delivered,16,Sofia Marsh,Milan,9,Leather Loafers,Footwear,1,340,340,140,200
+157,106,2026-03-06,Delivered,16,Sofia Marsh,Milan,3,Gold Earrings,Accessories,1,250,250,80,170
+158,106,2026-03-06,Delivered,16,Sofia Marsh,Milan,5,Structured Bag,Bags,1,480,480,210,270
+159,107,2026-03-06,Delivered,12,Kian Quinn,NYC,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+160,107,2026-03-06,Delivered,12,Kian Quinn,NYC,5,Structured Bag,Bags,1,480,480,210,270
+161,108,2026-03-07,Delivered,22,Lena Vale,Milan,1,Aura Silk Dress,Dresses,1,430,430,190,240
+162,108,2026-03-07,Delivered,22,Lena Vale,Milan,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+163,108,2026-03-07,Delivered,22,Lena Vale,Milan,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+164,109,2026-03-07,Delivered,19,Nina Knox,London,8,Satin Slip Top,Tops,2,140,280,100,180
+165,109,2026-03-07,Delivered,19,Nina Knox,London,9,Leather Loafers,Footwear,1,340,340,140,200
+166,110,2026-03-07,Delivered,1,Eli Cole,London,2,Linen Blazer,Outerwear,1,290,290,120,170
+167,110,2026-03-07,Delivered,1,Eli Cole,London,3,Gold Earrings,Accessories,1,250,250,80,170
+168,111,2026-03-08,Delivered,1,Eli Cole,London,10,Pearl Necklace,Accessories,1,180,180,60,120
+169,112,2026-03-08,Cancelled,1,Eli Cole,London,2,Linen Blazer,Outerwear,2,290,580,240,340
+170,112,2026-03-08,Cancelled,1,Eli Cole,London,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+171,113,2026-03-09,Delivered,48,Tara Bell,NYC,6,Wool Trench Coat,Outerwear,1,620,620,280,340
+172,114,2026-03-10,Delivered,20,Ines Cole,Paris,9,Leather Loafers,Footwear,1,340,340,140,200
+173,114,2026-03-10,Delivered,20,Ines Cole,Paris,4,Cashmere Knit,Knitwear,2,365,730,300,430
+174,114,2026-03-10,Delivered,20,Ines Cole,Paris,1,Aura Silk Dress,Dresses,1,430,430,190,240
+175,115,2026-03-10,Delivered,3,Maya Reed,London,1,Aura Silk Dress,Dresses,1,430,430,190,240
+176,115,2026-03-10,Delivered,3,Maya Reed,London,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+177,116,2026-03-11,Delivered,11,Liam Shaw,Milan,5,Structured Bag,Bags,1,480,480,210,270
+178,117,2026-03-11,Delivered,17,Ravi Rowe,Milan,3,Gold Earrings,Accessories,1,250,250,80,170
+179,118,2026-03-11,Delivered,24,Nina Frost,Paris,12,Silk Scarf,Accessories,1,95,95,30,65
+180,118,2026-03-11,Delivered,24,Nina Frost,Paris,6,Wool Trench Coat,Outerwear,1,620,620,280,340
+181,119,2026-03-13,Delivered,9,Isla Frost,London,8,Satin Slip Top,Tops,1,140,140,50,90
+182,119,2026-03-13,Delivered,9,Isla Frost,London,5,Structured Bag,Bags,1,480,480,210,270
+183,120,2026-03-13,Delivered,21,Nina Bell,London,6,Wool Trench Coat,Outerwear,1,620,620,280,340
+184,121,2026-03-14,Delivered,11,Liam Shaw,Milan,10,Pearl Necklace,Accessories,1,180,180,60,120
+185,122,2026-03-15,Delivered,48,Tara Bell,NYC,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+186,122,2026-03-15,Delivered,48,Tara Bell,NYC,3,Gold Earrings,Accessories,1,250,250,80,170
+187,123,2026-03-15,Delivered,24,Nina Frost,Paris,2,Linen Blazer,Outerwear,1,290,290,120,170
+188,123,2026-03-15,Delivered,24,Nina Frost,Paris,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+189,124,2026-03-16,Delivered,105,Liam Marsh,Paris,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+190,124,2026-03-16,Delivered,105,Liam Marsh,Paris,3,Gold Earrings,Accessories,1,250,250,80,170
+191,124,2026-03-16,Delivered,105,Liam Marsh,Paris,5,Structured Bag,Bags,1,480,480,210,270
+192,125,2026-03-16,Delivered,25,Ines Hart,Paris,5,Structured Bag,Bags,1,480,480,210,270
+193,126,2026-03-17,Delivered,14,Dana Blake,NYC,4,Cashmere Knit,Knitwear,1,365,365,150,215
+194,127,2026-03-18,Delivered,7,Isla Vale,NYC,4,Cashmere Knit,Knitwear,1,365,365,150,215
+195,128,2026-03-19,Delivered,6,Clara Cole,London,2,Linen Blazer,Outerwear,1,290,290,120,170
+196,129,2026-03-19,Delivered,3,Maya Reed,London,2,Linen Blazer,Outerwear,1,290,290,120,170
+197,130,2026-03-20,Delivered,23,Omar Blake,Milan,6,Wool Trench Coat,Outerwear,1,620,620,280,340
+198,131,2026-03-20,Delivered,14,Dana Blake,NYC,1,Aura Silk Dress,Dresses,1,430,430,190,240
+199,131,2026-03-20,Delivered,14,Dana Blake,NYC,5,Structured Bag,Bags,1,480,480,210,270
+200,132,2026-03-20,Delivered,17,Ravi Rowe,Milan,9,Leather Loafers,Footwear,1,340,340,140,200
+201,133,2026-03-22,Delivered,1,Eli Cole,London,4,Cashmere Knit,Knitwear,1,365,365,150,215
+202,133,2026-03-22,Delivered,1,Eli Cole,London,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+203,134,2026-03-22,Delivered,23,Omar Blake,Milan,2,Linen Blazer,Outerwear,2,290,580,240,340
+204,135,2026-03-22,Cancelled,17,Ravi Rowe,Milan,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+205,136,2026-03-23,Delivered,3,Maya Reed,London,4,Cashmere Knit,Knitwear,1,365,365,150,215
+206,137,2026-03-23,Delivered,6,Clara Cole,London,8,Satin Slip Top,Tops,1,140,140,50,90
+207,137,2026-03-23,Delivered,6,Clara Cole,London,10,Pearl Necklace,Accessories,1,180,180,60,120
+208,138,2026-03-23,Delivered,6,Clara Cole,London,8,Satin Slip Top,Tops,1,140,140,50,90
+209,139,2026-03-23,Delivered,6,Clara Cole,London,10,Pearl Necklace,Accessories,1,180,180,60,120
+210,139,2026-03-23,Delivered,6,Clara Cole,London,3,Gold Earrings,Accessories,1,250,250,80,170
+211,139,2026-03-23,Delivered,6,Clara Cole,London,5,Structured Bag,Bags,1,480,480,210,270
+212,140,2026-03-24,Delivered,5,Leo Hart,Milan,10,Pearl Necklace,Accessories,1,180,180,60,120
+213,141,2026-03-24,Delivered,15,Nina Cole,Berlin,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+214,142,2026-03-25,Cancelled,8,Dana Cole,Milan,1,Aura Silk Dress,Dresses,1,430,430,190,240
+215,143,2026-03-25,Delivered,3,Maya Reed,London,3,Gold Earrings,Accessories,1,250,250,80,170
+216,144,2026-03-25,Delivered,9,Isla Frost,London,1,Aura Silk Dress,Dresses,1,430,430,190,240
+217,144,2026-03-25,Delivered,9,Isla Frost,London,6,Wool Trench Coat,Outerwear,1,620,620,280,340
+218,145,2026-03-26,Delivered,24,Nina Frost,Paris,2,Linen Blazer,Outerwear,1,290,290,120,170
+219,145,2026-03-26,Delivered,24,Nina Frost,Paris,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+220,146,2026-03-26,Delivered,2,Liam Park,London,3,Gold Earrings,Accessories,1,250,250,80,170
+221,146,2026-03-26,Delivered,2,Liam Park,London,5,Structured Bag,Bags,1,480,480,210,270
+222,147,2026-03-27,Delivered,2,Liam Park,London,2,Linen Blazer,Outerwear,1,290,290,120,170
+223,148,2026-03-27,Delivered,5,Leo Hart,Milan,3,Gold Earrings,Accessories,1,250,250,80,170
+224,149,2026-03-28,Cancelled,14,Dana Blake,NYC,3,Gold Earrings,Accessories,1,250,250,80,170
+225,150,2026-03-28,Delivered,5,Leo Hart,Milan,12,Silk Scarf,Accessories,1,95,95,30,65
+226,151,2026-03-29,Delivered,1,Eli Cole,London,1,Aura Silk Dress,Dresses,1,430,430,190,240
+227,151,2026-03-29,Delivered,1,Eli Cole,London,2,Linen Blazer,Outerwear,1,290,290,120,170
+228,152,2026-03-29,Delivered,2,Liam Park,London,5,Structured Bag,Bags,1,480,480,210,270
+229,153,2026-03-29,Delivered,5,Leo Hart,Milan,1,Aura Silk Dress,Dresses,1,430,430,190,240
+230,154,2026-03-29,Delivered,12,Kian Quinn,NYC,6,Wool Trench Coat,Outerwear,1,620,620,280,340
+231,155,2026-03-29,Delivered,14,Dana Blake,NYC,1,Aura Silk Dress,Dresses,1,430,430,190,240
+232,156,2026-03-29,Cancelled,12,Kian Quinn,NYC,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+233,156,2026-03-29,Cancelled,12,Kian Quinn,NYC,6,Wool Trench Coat,Outerwear,1,620,620,280,340
+234,157,2026-03-30,Delivered,21,Nina Bell,London,1,Aura Silk Dress,Dresses,1,430,430,190,240
+235,157,2026-03-30,Delivered,21,Nina Bell,London,3,Gold Earrings,Accessories,1,250,250,80,170
+236,158,2026-04-01,Delivered,48,Tara Bell,NYC,12,Silk Scarf,Accessories,1,95,95,30,65
+237,159,2026-04-01,Delivered,5,Leo Hart,Milan,8,Satin Slip Top,Tops,1,140,140,50,90
+238,160,2026-04-02,Delivered,21,Nina Bell,London,1,Aura Silk Dress,Dresses,1,430,430,190,240
+239,161,2026-04-02,Delivered,7,Isla Vale,NYC,4,Cashmere Knit,Knitwear,1,365,365,150,215
+240,162,2026-04-02,Delivered,14,Dana Blake,NYC,10,Pearl Necklace,Accessories,1,180,180,60,120
+241,163,2026-04-02,Delivered,20,Ines Cole,Paris,1,Aura Silk Dress,Dresses,1,430,430,190,240
+242,163,2026-04-02,Delivered,20,Ines Cole,Paris,10,Pearl Necklace,Accessories,1,180,180,60,120
+243,164,2026-04-03,Delivered,9,Isla Frost,London,9,Leather Loafers,Footwear,1,340,340,140,200
+244,165,2026-04-04,Delivered,3,Maya Reed,London,1,Aura Silk Dress,Dresses,1,430,430,190,240
+245,165,2026-04-04,Delivered,3,Maya Reed,London,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+246,165,2026-04-04,Delivered,3,Maya Reed,London,4,Cashmere Knit,Knitwear,1,365,365,150,215
+247,166,2026-04-04,Delivered,16,Sofia Marsh,Milan,3,Gold Earrings,Accessories,1,250,250,80,170
+248,167,2026-04-05,Delivered,94,Kian Rowe,Milan,9,Leather Loafers,Footwear,1,340,340,140,200
+249,167,2026-04-05,Delivered,94,Kian Rowe,Milan,3,Gold Earrings,Accessories,2,250,500,160,340
+250,167,2026-04-05,Delivered,94,Kian Rowe,Milan,6,Wool Trench Coat,Outerwear,1,620,620,280,340
+251,168,2026-04-05,Delivered,24,Nina Frost,Paris,1,Aura Silk Dress,Dresses,1,430,430,190,240
+252,169,2026-04-05,Delivered,11,Liam Shaw,Milan,12,Silk Scarf,Accessories,1,95,95,30,65
+253,170,2026-04-06,Delivered,2,Liam Park,London,3,Gold Earrings,Accessories,1,250,250,80,170
+254,170,2026-04-06,Delivered,2,Liam Park,London,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+255,171,2026-04-07,Delivered,22,Lena Vale,Milan,1,Aura Silk Dress,Dresses,1,430,430,190,240
+256,172,2026-04-07,Delivered,21,Nina Bell,London,8,Satin Slip Top,Tops,1,140,140,50,90
+257,173,2026-04-07,Delivered,17,Ravi Rowe,Milan,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+258,173,2026-04-07,Delivered,17,Ravi Rowe,Milan,4,Cashmere Knit,Knitwear,1,365,365,150,215
+259,174,2026-04-07,Delivered,12,Kian Quinn,NYC,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+260,175,2026-04-09,Delivered,22,Lena Vale,Milan,12,Silk Scarf,Accessories,1,95,95,30,65
+261,176,2026-04-09,Delivered,6,Clara Cole,London,8,Satin Slip Top,Tops,1,140,140,50,90
+262,176,2026-04-09,Delivered,6,Clara Cole,London,3,Gold Earrings,Accessories,1,250,250,80,170
+263,177,2026-04-10,Delivered,105,Liam Marsh,Paris,1,Aura Silk Dress,Dresses,1,430,430,190,240
+264,177,2026-04-10,Delivered,105,Liam Marsh,Paris,2,Linen Blazer,Outerwear,1,290,290,120,170
+265,178,2026-04-10,Delivered,3,Maya Reed,London,4,Cashmere Knit,Knitwear,1,365,365,150,215
+266,179,2026-04-11,Delivered,3,Maya Reed,London,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+267,180,2026-04-11,Delivered,20,Ines Cole,Paris,6,Wool Trench Coat,Outerwear,1,620,620,280,340
+268,181,2026-04-11,Delivered,15,Nina Cole,Berlin,10,Pearl Necklace,Accessories,1,180,180,60,120
+269,182,2026-04-11,Delivered,7,Isla Vale,NYC,3,Gold Earrings,Accessories,1,250,250,80,170
+270,183,2026-04-11,Delivered,20,Ines Cole,Paris,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+271,184,2026-04-12,Delivered,21,Nina Bell,London,12,Silk Scarf,Accessories,1,95,95,30,65
+272,185,2026-04-12,Delivered,25,Ines Hart,Paris,5,Structured Bag,Bags,1,480,480,210,270
+273,186,2026-04-12,Delivered,16,Sofia Marsh,Milan,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+274,187,2026-04-13,Delivered,22,Lena Vale,Milan,10,Pearl Necklace,Accessories,2,180,360,120,240
+275,187,2026-04-13,Delivered,22,Lena Vale,Milan,3,Gold Earrings,Accessories,2,250,500,160,340
+276,187,2026-04-13,Delivered,22,Lena Vale,Milan,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+277,188,2026-04-13,Delivered,18,Anya Rhodes,Milan,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+278,188,2026-04-13,Delivered,18,Anya Rhodes,Milan,5,Structured Bag,Bags,1,480,480,210,270
+279,189,2026-04-14,Delivered,28,Elara Cole,Berlin,5,Structured Bag,Bags,1,480,480,210,270
+280,189,2026-04-14,Delivered,28,Elara Cole,Berlin,6,Wool Trench Coat,Outerwear,1,620,620,280,340
+281,190,2026-04-14,Delivered,26,Arlo Park,Milan,2,Linen Blazer,Outerwear,1,290,290,120,170
+282,190,2026-04-14,Delivered,26,Arlo Park,Milan,3,Gold Earrings,Accessories,2,250,500,160,340
+283,191,2026-04-14,Delivered,2,Liam Park,London,10,Pearl Necklace,Accessories,1,180,180,60,120
+284,191,2026-04-14,Delivered,2,Liam Park,London,3,Gold Earrings,Accessories,1,250,250,80,170
+285,192,2026-04-14,Delivered,15,Nina Cole,Berlin,10,Pearl Necklace,Accessories,1,180,180,60,120
+286,192,2026-04-14,Delivered,15,Nina Cole,Berlin,3,Gold Earrings,Accessories,1,250,250,80,170
+287,192,2026-04-14,Delivered,15,Nina Cole,Berlin,4,Cashmere Knit,Knitwear,1,365,365,150,215
+288,193,2026-04-15,Delivered,2,Liam Park,London,1,Aura Silk Dress,Dresses,1,430,430,190,240
+289,193,2026-04-15,Delivered,2,Liam Park,London,2,Linen Blazer,Outerwear,1,290,290,120,170
+290,194,2026-04-17,Delivered,6,Clara Cole,London,1,Aura Silk Dress,Dresses,1,430,430,190,240
+291,195,2026-04-17,Delivered,1,Eli Cole,London,2,Linen Blazer,Outerwear,1,290,290,120,170
+292,196,2026-04-17,Delivered,12,Kian Quinn,NYC,12,Silk Scarf,Accessories,1,95,95,30,65
+293,197,2026-04-18,Delivered,16,Sofia Marsh,Milan,8,Satin Slip Top,Tops,1,140,140,50,90
+294,198,2026-04-19,Delivered,26,Arlo Park,Milan,8,Satin Slip Top,Tops,2,140,280,100,180
+295,198,2026-04-19,Delivered,26,Arlo Park,Milan,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+296,199,2026-04-19,Delivered,14,Dana Blake,NYC,12,Silk Scarf,Accessories,1,95,95,30,65
+297,200,2026-04-22,Delivered,79,Alina Sloan,London,10,Pearl Necklace,Accessories,1,180,180,60,120
+298,201,2026-04-22,Cancelled,62,Eli Park,London,2,Linen Blazer,Outerwear,1,290,290,120,170
+299,201,2026-04-22,Cancelled,62,Eli Park,London,12,Silk Scarf,Accessories,1,95,95,30,65
+300,202,2026-04-22,Delivered,25,Ines Hart,Paris,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+301,203,2026-04-23,Delivered,24,Nina Frost,Paris,9,Leather Loafers,Footwear,1,340,340,140,200
+302,203,2026-04-23,Delivered,24,Nina Frost,Paris,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+303,203,2026-04-23,Delivered,24,Nina Frost,Paris,5,Structured Bag,Bags,1,480,480,210,270
+304,204,2026-04-24,Cancelled,6,Clara Cole,London,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+305,205,2026-04-24,Delivered,13,Leila Bell,NYC,12,Silk Scarf,Accessories,1,95,95,30,65
+306,206,2026-04-24,Delivered,23,Omar Blake,Milan,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+307,207,2026-04-25,Delivered,10,Dana Bell,Paris,1,Aura Silk Dress,Dresses,1,430,430,190,240
+308,207,2026-04-25,Delivered,10,Dana Bell,Paris,4,Cashmere Knit,Knitwear,1,365,365,150,215
+309,208,2026-04-25,Delivered,9,Isla Frost,London,5,Structured Bag,Bags,1,480,480,210,270
+310,208,2026-04-25,Delivered,9,Isla Frost,London,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+311,209,2026-04-26,Delivered,3,Maya Reed,London,8,Satin Slip Top,Tops,1,140,140,50,90
+312,209,2026-04-26,Delivered,3,Maya Reed,London,10,Pearl Necklace,Accessories,1,180,180,60,120
+313,209,2026-04-26,Delivered,3,Maya Reed,London,2,Linen Blazer,Outerwear,1,290,290,120,170
+314,210,2026-04-27,Delivered,7,Isla Vale,NYC,1,Aura Silk Dress,Dresses,1,430,430,190,240
+315,210,2026-04-27,Delivered,7,Isla Vale,NYC,2,Linen Blazer,Outerwear,1,290,290,120,170
+316,211,2026-04-27,Delivered,145,Elara Park,London,3,Gold Earrings,Accessories,1,250,250,80,170
+317,211,2026-04-27,Delivered,145,Elara Park,London,4,Cashmere Knit,Knitwear,1,365,365,150,215
+318,212,2026-04-27,Delivered,25,Ines Hart,Paris,4,Cashmere Knit,Knitwear,1,365,365,150,215
+319,213,2026-04-28,Delivered,9,Isla Frost,London,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+320,214,2026-04-28,Delivered,24,Nina Frost,Paris,8,Satin Slip Top,Tops,1,140,140,50,90
+321,214,2026-04-28,Delivered,24,Nina Frost,Paris,9,Leather Loafers,Footwear,1,340,340,140,200
+322,215,2026-04-29,Delivered,120,Leo Moss,NYC,2,Linen Blazer,Outerwear,1,290,290,120,170
+323,215,2026-04-29,Delivered,120,Leo Moss,NYC,10,Pearl Necklace,Accessories,1,180,180,60,120
+324,216,2026-04-30,Delivered,48,Tara Bell,NYC,8,Satin Slip Top,Tops,1,140,140,50,90
+325,216,2026-04-30,Delivered,48,Tara Bell,NYC,1,Aura Silk Dress,Dresses,1,430,430,190,240
+326,216,2026-04-30,Delivered,48,Tara Bell,NYC,4,Cashmere Knit,Knitwear,1,365,365,150,215
+327,217,2026-04-30,Delivered,120,Leo Moss,NYC,6,Wool Trench Coat,Outerwear,1,620,620,280,340
+328,217,2026-04-30,Delivered,120,Leo Moss,NYC,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+329,218,2026-05-01,Cancelled,20,Ines Cole,Paris,5,Structured Bag,Bags,1,480,480,210,270
+330,219,2026-05-01,Delivered,24,Nina Frost,Paris,8,Satin Slip Top,Tops,1,140,140,50,90
+331,219,2026-05-01,Delivered,24,Nina Frost,Paris,4,Cashmere Knit,Knitwear,1,365,365,150,215
+332,220,2026-05-02,Cancelled,95,Ravi Knox,NYC,5,Structured Bag,Bags,1,480,480,210,270
+333,221,2026-05-02,Delivered,1,Eli Cole,London,5,Structured Bag,Bags,2,480,960,420,540
+334,222,2026-05-02,Delivered,14,Dana Blake,NYC,1,Aura Silk Dress,Dresses,1,430,430,190,240
+335,222,2026-05-02,Delivered,14,Dana Blake,NYC,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+336,223,2026-05-02,Cancelled,28,Elara Cole,Berlin,9,Leather Loafers,Footwear,2,340,680,280,400
+337,223,2026-05-02,Cancelled,28,Elara Cole,Berlin,3,Gold Earrings,Accessories,1,250,250,80,170
+338,223,2026-05-02,Cancelled,28,Elara Cole,Berlin,12,Silk Scarf,Accessories,1,95,95,30,65
+339,224,2026-05-03,Delivered,17,Ravi Rowe,Milan,2,Linen Blazer,Outerwear,1,290,290,120,170
+340,224,2026-05-03,Delivered,17,Ravi Rowe,Milan,12,Silk Scarf,Accessories,1,95,95,30,65
+341,225,2026-05-04,Delivered,3,Maya Reed,London,8,Satin Slip Top,Tops,1,140,140,50,90
+342,225,2026-05-04,Delivered,3,Maya Reed,London,2,Linen Blazer,Outerwear,1,290,290,120,170
+343,226,2026-05-05,Delivered,16,Sofia Marsh,Milan,8,Satin Slip Top,Tops,1,140,140,50,90
+344,227,2026-05-05,Cancelled,12,Kian Quinn,NYC,1,Aura Silk Dress,Dresses,1,430,430,190,240
+345,227,2026-05-05,Cancelled,12,Kian Quinn,NYC,3,Gold Earrings,Accessories,1,250,250,80,170
+346,227,2026-05-05,Cancelled,12,Kian Quinn,NYC,6,Wool Trench Coat,Outerwear,1,620,620,280,340
+347,228,2026-05-07,Delivered,12,Kian Quinn,NYC,9,Leather Loafers,Footwear,1,340,340,140,200
+348,229,2026-05-08,Delivered,1,Eli Cole,London,3,Gold Earrings,Accessories,1,250,250,80,170
+349,230,2026-05-08,Delivered,2,Liam Park,London,6,Wool Trench Coat,Outerwear,1,620,620,280,340
+350,231,2026-05-09,Delivered,16,Sofia Marsh,Milan,9,Leather Loafers,Footwear,1,340,340,140,200
+351,231,2026-05-09,Delivered,16,Sofia Marsh,Milan,10,Pearl Necklace,Accessories,1,180,180,60,120
+352,231,2026-05-09,Delivered,16,Sofia Marsh,Milan,4,Cashmere Knit,Knitwear,1,365,365,150,215
+353,232,2026-05-09,Delivered,17,Ravi Rowe,Milan,12,Silk Scarf,Accessories,1,95,95,30,65
+354,233,2026-05-09,Delivered,116,Lena Sloan,Milan,9,Leather Loafers,Footwear,1,340,340,140,200
+355,233,2026-05-09,Delivered,116,Lena Sloan,Milan,10,Pearl Necklace,Accessories,1,180,180,60,120
+356,234,2026-05-10,Delivered,79,Alina Sloan,London,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+357,234,2026-05-10,Delivered,79,Alina Sloan,London,4,Cashmere Knit,Knitwear,1,365,365,150,215
+358,235,2026-05-10,Delivered,14,Dana Blake,NYC,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+359,236,2026-05-10,Delivered,94,Kian Rowe,Milan,3,Gold Earrings,Accessories,1,250,250,80,170
+360,236,2026-05-10,Delivered,94,Kian Rowe,Milan,5,Structured Bag,Bags,1,480,480,210,270
+361,237,2026-05-11,Delivered,20,Ines Cole,Paris,8,Satin Slip Top,Tops,2,140,280,100,180
+362,237,2026-05-11,Delivered,20,Ines Cole,Paris,9,Leather Loafers,Footwear,1,340,340,140,200
+363,237,2026-05-11,Delivered,20,Ines Cole,Paris,4,Cashmere Knit,Knitwear,1,365,365,150,215
+364,238,2026-05-11,Delivered,1,Eli Cole,London,6,Wool Trench Coat,Outerwear,1,620,620,280,340
+365,239,2026-05-12,Delivered,4,Anya Park,NYC,12,Silk Scarf,Accessories,1,95,95,30,65
+366,239,2026-05-12,Delivered,4,Anya Park,NYC,4,Cashmere Knit,Knitwear,1,365,365,150,215
+367,239,2026-05-12,Delivered,4,Anya Park,NYC,6,Wool Trench Coat,Outerwear,1,620,620,280,340
+368,240,2026-05-12,Cancelled,62,Eli Park,London,8,Satin Slip Top,Tops,1,140,140,50,90
+369,241,2026-05-13,Delivered,25,Ines Hart,Paris,10,Pearl Necklace,Accessories,1,180,180,60,120
+370,241,2026-05-13,Delivered,25,Ines Hart,Paris,4,Cashmere Knit,Knitwear,1,365,365,150,215
+371,242,2026-05-13,Delivered,48,Tara Bell,NYC,1,Aura Silk Dress,Dresses,1,430,430,190,240
+372,242,2026-05-13,Delivered,48,Tara Bell,NYC,5,Structured Bag,Bags,1,480,480,210,270
+373,243,2026-05-13,Delivered,25,Ines Hart,Paris,3,Gold Earrings,Accessories,1,250,250,80,170
+374,244,2026-05-14,Delivered,10,Dana Bell,Paris,9,Leather Loafers,Footwear,1,340,340,140,200
+375,245,2026-05-14,Delivered,9,Isla Frost,London,3,Gold Earrings,Accessories,1,250,250,80,170
+376,246,2026-05-14,Cancelled,10,Dana Bell,Paris,9,Leather Loafers,Footwear,1,340,340,140,200
+377,246,2026-05-14,Cancelled,10,Dana Bell,Paris,2,Linen Blazer,Outerwear,1,290,290,120,170
+378,247,2026-05-14,Delivered,10,Dana Bell,Paris,3,Gold Earrings,Accessories,1,250,250,80,170
+379,248,2026-05-15,Delivered,68,Liam Rhodes,Paris,8,Satin Slip Top,Tops,1,140,140,50,90
+380,249,2026-05-15,Delivered,25,Ines Hart,Paris,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+381,250,2026-05-15,Cancelled,25,Ines Hart,Paris,4,Cashmere Knit,Knitwear,1,365,365,150,215
+382,251,2026-05-15,Delivered,24,Nina Frost,Paris,2,Linen Blazer,Outerwear,1,290,290,120,170
+383,251,2026-05-15,Delivered,24,Nina Frost,Paris,5,Structured Bag,Bags,1,480,480,210,270
+384,252,2026-05-16,Delivered,24,Nina Frost,Paris,1,Aura Silk Dress,Dresses,1,430,430,190,240
+385,253,2026-05-16,Delivered,17,Ravi Rowe,Milan,1,Aura Silk Dress,Dresses,1,430,430,190,240
+386,254,2026-05-16,Delivered,10,Dana Bell,Paris,8,Satin Slip Top,Tops,1,140,140,50,90
+387,254,2026-05-16,Delivered,10,Dana Bell,Paris,11,Wide-Leg Trousers,Trousers,2,260,520,200,320
+388,254,2026-05-16,Delivered,10,Dana Bell,Paris,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+389,255,2026-05-16,Delivered,58,Elara Frost,London,10,Pearl Necklace,Accessories,1,180,180,60,120
+390,256,2026-05-17,Delivered,1,Eli Cole,London,10,Pearl Necklace,Accessories,1,180,180,60,120
+391,256,2026-05-17,Delivered,1,Eli Cole,London,7,Pleated Midi Skirt,Skirts,2,210,420,160,260
+392,257,2026-05-17,Delivered,78,Isla Quinn,Paris,5,Structured Bag,Bags,1,480,480,210,270
+393,258,2026-05-18,Delivered,24,Nina Frost,Paris,9,Leather Loafers,Footwear,2,340,680,280,400
+394,259,2026-05-19,Delivered,19,Nina Knox,London,2,Linen Blazer,Outerwear,1,290,290,120,170
+395,259,2026-05-19,Delivered,19,Nina Knox,London,10,Pearl Necklace,Accessories,1,180,180,60,120
+396,260,2026-05-19,Delivered,6,Clara Cole,London,9,Leather Loafers,Footwear,1,340,340,140,200
+397,261,2026-05-19,Delivered,68,Liam Rhodes,Paris,3,Gold Earrings,Accessories,1,250,250,80,170
+398,262,2026-05-20,Delivered,11,Liam Shaw,Milan,9,Leather Loafers,Footwear,1,340,340,140,200
+399,262,2026-05-20,Delivered,11,Liam Shaw,Milan,10,Pearl Necklace,Accessories,1,180,180,60,120
+400,263,2026-05-21,Delivered,10,Dana Bell,Paris,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+401,264,2026-05-21,Delivered,1,Eli Cole,London,8,Satin Slip Top,Tops,1,140,140,50,90
+402,265,2026-05-22,Delivered,79,Alina Sloan,London,3,Gold Earrings,Accessories,2,250,500,160,340
+403,265,2026-05-22,Delivered,79,Alina Sloan,London,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+404,266,2026-05-22,Delivered,13,Leila Bell,NYC,1,Aura Silk Dress,Dresses,1,430,430,190,240
+405,267,2026-05-22,Delivered,79,Alina Sloan,London,12,Silk Scarf,Accessories,1,95,95,30,65
+406,268,2026-05-24,Delivered,16,Sofia Marsh,Milan,8,Satin Slip Top,Tops,1,140,140,50,90
+407,269,2026-05-24,Delivered,12,Kian Quinn,NYC,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+408,270,2026-05-24,Cancelled,128,Vera Vale,Paris,8,Satin Slip Top,Tops,1,140,140,50,90
+409,271,2026-05-24,Delivered,3,Maya Reed,London,2,Linen Blazer,Outerwear,1,290,290,120,170
+410,272,2026-05-25,Delivered,79,Alina Sloan,London,12,Silk Scarf,Accessories,2,95,190,60,130
+411,273,2026-05-25,Delivered,20,Ines Cole,Paris,5,Structured Bag,Bags,1,480,480,210,270
+412,274,2026-05-25,Delivered,3,Maya Reed,London,8,Satin Slip Top,Tops,1,140,140,50,90
+413,275,2026-05-26,Delivered,95,Ravi Knox,NYC,4,Cashmere Knit,Knitwear,1,365,365,150,215
+414,276,2026-05-28,Delivered,1,Eli Cole,London,1,Aura Silk Dress,Dresses,1,430,430,190,240
+415,276,2026-05-28,Delivered,1,Eli Cole,London,10,Pearl Necklace,Accessories,1,180,180,60,120
+416,277,2026-05-28,Delivered,21,Nina Bell,London,6,Wool Trench Coat,Outerwear,1,620,620,280,340
+417,278,2026-05-30,Delivered,6,Clara Cole,London,3,Gold Earrings,Accessories,1,250,250,80,170
+418,279,2026-05-31,Delivered,128,Vera Vale,Paris,2,Linen Blazer,Outerwear,1,290,290,120,170
+419,280,2026-05-31,Delivered,25,Ines Hart,Paris,4,Cashmere Knit,Knitwear,1,365,365,150,215
+420,281,2026-06-01,Delivered,21,Nina Bell,London,10,Pearl Necklace,Accessories,2,180,360,120,240
+421,282,2026-06-01,Cancelled,9,Isla Frost,London,2,Linen Blazer,Outerwear,1,290,290,120,170
+422,282,2026-06-01,Cancelled,9,Isla Frost,London,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+423,283,2026-06-01,Delivered,63,Noor Rhodes,NYC,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+424,284,2026-06-01,Delivered,25,Ines Hart,Paris,3,Gold Earrings,Accessories,1,250,250,80,170
+425,285,2026-06-02,Delivered,3,Maya Reed,London,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+426,286,2026-06-02,Delivered,79,Alina Sloan,London,1,Aura Silk Dress,Dresses,1,430,430,190,240
+427,287,2026-06-02,Delivered,92,Eli Marsh,Milan,8,Satin Slip Top,Tops,1,140,140,50,90
+428,287,2026-06-02,Delivered,92,Eli Marsh,Milan,3,Gold Earrings,Accessories,1,250,250,80,170
+429,288,2026-06-03,Delivered,6,Clara Cole,London,1,Aura Silk Dress,Dresses,1,430,430,190,240
+430,289,2026-06-03,Delivered,1,Eli Cole,London,9,Leather Loafers,Footwear,2,340,680,280,400
+431,290,2026-06-04,Cancelled,8,Dana Cole,Milan,4,Cashmere Knit,Knitwear,1,365,365,150,215
+432,290,2026-06-04,Cancelled,8,Dana Cole,Milan,12,Silk Scarf,Accessories,2,95,190,60,130
+433,291,2026-06-04,Delivered,3,Maya Reed,London,8,Satin Slip Top,Tops,1,140,140,50,90
+434,291,2026-06-04,Delivered,3,Maya Reed,London,3,Gold Earrings,Accessories,1,250,250,80,170
+435,291,2026-06-04,Delivered,3,Maya Reed,London,4,Cashmere Knit,Knitwear,1,365,365,150,215
+436,292,2026-06-05,Delivered,14,Dana Blake,NYC,12,Silk Scarf,Accessories,1,95,95,30,65
+437,293,2026-06-05,Delivered,116,Lena Sloan,Milan,1,Aura Silk Dress,Dresses,1,430,430,190,240
+438,294,2026-06-05,Cancelled,12,Kian Quinn,NYC,1,Aura Silk Dress,Dresses,1,430,430,190,240
+439,294,2026-06-05,Cancelled,12,Kian Quinn,NYC,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+440,295,2026-06-05,Delivered,21,Nina Bell,London,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+441,296,2026-06-06,Delivered,21,Nina Bell,London,10,Pearl Necklace,Accessories,2,180,360,120,240
+442,297,2026-06-06,Delivered,5,Leo Hart,Milan,10,Pearl Necklace,Accessories,1,180,180,60,120
+443,298,2026-06-07,Delivered,58,Elara Frost,London,3,Gold Earrings,Accessories,1,250,250,80,170
+444,299,2026-06-08,Delivered,87,Arlo Rowe,Milan,4,Cashmere Knit,Knitwear,1,365,365,150,215
+445,300,2026-06-08,Delivered,12,Kian Quinn,NYC,10,Pearl Necklace,Accessories,1,180,180,60,120
+446,300,2026-06-08,Delivered,12,Kian Quinn,NYC,4,Cashmere Knit,Knitwear,1,365,365,150,215
+447,300,2026-06-08,Delivered,12,Kian Quinn,NYC,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+448,301,2026-06-08,Delivered,145,Elara Park,London,1,Aura Silk Dress,Dresses,1,430,430,190,240
+449,301,2026-06-08,Delivered,145,Elara Park,London,3,Gold Earrings,Accessories,1,250,250,80,170
+450,302,2026-06-08,Delivered,62,Eli Park,London,2,Linen Blazer,Outerwear,1,290,290,120,170
+451,302,2026-06-08,Delivered,62,Eli Park,London,5,Structured Bag,Bags,1,480,480,210,270
+452,303,2026-06-08,Delivered,12,Kian Quinn,NYC,8,Satin Slip Top,Tops,1,140,140,50,90
+453,304,2026-06-08,Delivered,105,Liam Marsh,Paris,2,Linen Blazer,Outerwear,1,290,290,120,170
+454,304,2026-06-08,Delivered,105,Liam Marsh,Paris,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+455,305,2026-06-09,Delivered,68,Liam Rhodes,Paris,6,Wool Trench Coat,Outerwear,1,620,620,280,340
+456,306,2026-06-10,Delivered,8,Dana Cole,Milan,6,Wool Trench Coat,Outerwear,1,620,620,280,340
+457,307,2026-06-10,Delivered,94,Kian Rowe,Milan,4,Cashmere Knit,Knitwear,1,365,365,150,215
+458,308,2026-06-10,Delivered,12,Kian Quinn,NYC,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+459,309,2026-06-10,Delivered,129,Clara Marsh,Milan,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+460,310,2026-06-10,Delivered,7,Isla Vale,NYC,8,Satin Slip Top,Tops,1,140,140,50,90
+461,311,2026-06-11,Delivered,25,Ines Hart,Paris,3,Gold Earrings,Accessories,1,250,250,80,170
+462,312,2026-06-11,Delivered,20,Ines Cole,Paris,12,Silk Scarf,Accessories,1,95,95,30,65
+463,313,2026-06-11,Delivered,6,Clara Cole,London,4,Cashmere Knit,Knitwear,1,365,365,150,215
+464,314,2026-06-12,Delivered,12,Kian Quinn,NYC,9,Leather Loafers,Footwear,1,340,340,140,200
+465,315,2026-06-12,Delivered,6,Clara Cole,London,4,Cashmere Knit,Knitwear,1,365,365,150,215
+466,316,2026-06-12,Delivered,11,Liam Shaw,Milan,3,Gold Earrings,Accessories,1,250,250,80,170
+467,317,2026-06-12,Delivered,80,Liam Cole,NYC,10,Pearl Necklace,Accessories,1,180,180,60,120
+468,318,2026-06-12,Delivered,25,Ines Hart,Paris,12,Silk Scarf,Accessories,2,95,190,60,130
+469,319,2026-06-13,Cancelled,116,Lena Sloan,Milan,8,Satin Slip Top,Tops,2,140,280,100,180
+470,319,2026-06-13,Cancelled,116,Lena Sloan,Milan,4,Cashmere Knit,Knitwear,1,365,365,150,215
+471,320,2026-06-13,Delivered,25,Ines Hart,Paris,1,Aura Silk Dress,Dresses,1,430,430,190,240
+472,320,2026-06-13,Delivered,25,Ines Hart,Paris,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+473,321,2026-06-13,Delivered,6,Clara Cole,London,1,Aura Silk Dress,Dresses,1,430,430,190,240
+474,321,2026-06-13,Delivered,6,Clara Cole,London,3,Gold Earrings,Accessories,1,250,250,80,170
+475,322,2026-06-13,Cancelled,58,Elara Frost,London,3,Gold Earrings,Accessories,1,250,250,80,170
+476,323,2026-06-13,Delivered,12,Kian Quinn,NYC,8,Satin Slip Top,Tops,2,140,280,100,180
+477,323,2026-06-13,Delivered,12,Kian Quinn,NYC,1,Aura Silk Dress,Dresses,1,430,430,190,240
+478,323,2026-06-13,Delivered,12,Kian Quinn,NYC,6,Wool Trench Coat,Outerwear,1,620,620,280,340
+479,324,2026-06-14,Cancelled,66,Nina Quinn,Berlin,3,Gold Earrings,Accessories,1,250,250,80,170
+480,325,2026-06-14,Delivered,12,Kian Quinn,NYC,8,Satin Slip Top,Tops,1,140,140,50,90
+481,325,2026-06-14,Delivered,12,Kian Quinn,NYC,10,Pearl Necklace,Accessories,1,180,180,60,120
+482,326,2026-06-15,Cancelled,30,Omar Moss,Paris,2,Linen Blazer,Outerwear,1,290,290,120,170
+483,326,2026-06-15,Cancelled,30,Omar Moss,Paris,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+484,327,2026-06-15,Delivered,8,Dana Cole,Milan,1,Aura Silk Dress,Dresses,1,430,430,190,240
+485,327,2026-06-15,Delivered,8,Dana Cole,Milan,2,Linen Blazer,Outerwear,2,290,580,240,340
+486,328,2026-06-16,Delivered,80,Liam Cole,NYC,8,Satin Slip Top,Tops,1,140,140,50,90
+487,329,2026-06-16,Delivered,45,Liam Lowe,London,4,Cashmere Knit,Knitwear,1,365,365,150,215
+488,329,2026-06-16,Delivered,45,Liam Lowe,London,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+489,330,2026-06-16,Delivered,11,Liam Shaw,Milan,9,Leather Loafers,Footwear,1,340,340,140,200
+490,331,2026-06-17,Delivered,9,Isla Frost,London,8,Satin Slip Top,Tops,1,140,140,50,90
+491,331,2026-06-17,Delivered,9,Isla Frost,London,10,Pearl Necklace,Accessories,2,180,360,120,240
+492,332,2026-06-18,Delivered,14,Dana Blake,NYC,1,Aura Silk Dress,Dresses,1,430,430,190,240
+493,332,2026-06-18,Delivered,14,Dana Blake,NYC,3,Gold Earrings,Accessories,1,250,250,80,170
+494,333,2026-06-18,Delivered,43,Maya Rowe,London,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+495,334,2026-06-19,Delivered,105,Liam Marsh,Paris,1,Aura Silk Dress,Dresses,1,430,430,190,240
+496,334,2026-06-19,Delivered,105,Liam Marsh,Paris,3,Gold Earrings,Accessories,1,250,250,80,170
+497,335,2026-06-19,Delivered,1,Eli Cole,London,1,Aura Silk Dress,Dresses,1,430,430,190,240
+498,335,2026-06-19,Delivered,1,Eli Cole,London,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+499,336,2026-06-19,Cancelled,79,Alina Sloan,London,4,Cashmere Knit,Knitwear,1,365,365,150,215
+500,337,2026-06-20,Cancelled,17,Ravi Rowe,Milan,9,Leather Loafers,Footwear,1,340,340,140,200
+501,338,2026-06-20,Delivered,48,Tara Bell,NYC,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+502,339,2026-06-21,Delivered,3,Maya Reed,London,6,Wool Trench Coat,Outerwear,1,620,620,280,340
+503,340,2026-06-21,Delivered,5,Leo Hart,Milan,2,Linen Blazer,Outerwear,1,290,290,120,170
+504,341,2026-06-21,Delivered,95,Ravi Knox,NYC,6,Wool Trench Coat,Outerwear,2,620,1240,560,680
+505,342,2026-06-22,Delivered,22,Lena Vale,Milan,8,Satin Slip Top,Tops,1,140,140,50,90
+506,343,2026-06-22,Delivered,12,Kian Quinn,NYC,8,Satin Slip Top,Tops,1,140,140,50,90
+507,344,2026-06-22,Delivered,105,Liam Marsh,Paris,3,Gold Earrings,Accessories,2,250,500,160,340
+508,344,2026-06-22,Delivered,105,Liam Marsh,Paris,5,Structured Bag,Bags,1,480,480,210,270
+509,345,2026-06-23,Delivered,12,Kian Quinn,NYC,3,Gold Earrings,Accessories,1,250,250,80,170
+510,345,2026-06-23,Delivered,12,Kian Quinn,NYC,4,Cashmere Knit,Knitwear,1,365,365,150,215
+511,345,2026-06-23,Delivered,12,Kian Quinn,NYC,6,Wool Trench Coat,Outerwear,1,620,620,280,340
+512,346,2026-06-23,Delivered,23,Omar Blake,Milan,3,Gold Earrings,Accessories,1,250,250,80,170
+513,347,2026-06-23,Delivered,22,Lena Vale,Milan,12,Silk Scarf,Accessories,1,95,95,30,65
+514,348,2026-06-23,Delivered,12,Kian Quinn,NYC,5,Structured Bag,Bags,1,480,480,210,270
+515,349,2026-06-24,Delivered,2,Liam Park,London,9,Leather Loafers,Footwear,1,340,340,140,200
+516,349,2026-06-24,Delivered,2,Liam Park,London,11,Wide-Leg Trousers,Trousers,2,260,520,200,320
+517,350,2026-06-24,Delivered,3,Maya Reed,London,5,Structured Bag,Bags,1,480,480,210,270
+518,351,2026-06-24,Delivered,12,Kian Quinn,NYC,8,Satin Slip Top,Tops,1,140,140,50,90
+519,352,2026-06-25,Delivered,11,Liam Shaw,Milan,2,Linen Blazer,Outerwear,1,290,290,120,170
+520,352,2026-06-25,Delivered,11,Liam Shaw,Milan,3,Gold Earrings,Accessories,1,250,250,80,170
+521,352,2026-06-25,Delivered,11,Liam Shaw,Milan,5,Structured Bag,Bags,1,480,480,210,270
+522,353,2026-06-25,Delivered,7,Isla Vale,NYC,8,Satin Slip Top,Tops,1,140,140,50,90
+523,353,2026-06-25,Delivered,7,Isla Vale,NYC,1,Aura Silk Dress,Dresses,1,430,430,190,240
+524,354,2026-06-26,Delivered,22,Lena Vale,Milan,3,Gold Earrings,Accessories,1,250,250,80,170
+525,355,2026-06-26,Delivered,11,Liam Shaw,Milan,1,Aura Silk Dress,Dresses,2,430,860,380,480
+526,356,2026-06-26,Delivered,7,Isla Vale,NYC,3,Gold Earrings,Accessories,1,250,250,80,170
+527,357,2026-06-27,Delivered,24,Nina Frost,Paris,8,Satin Slip Top,Tops,1,140,140,50,90
+528,357,2026-06-27,Delivered,24,Nina Frost,Paris,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+529,358,2026-06-27,Delivered,18,Anya Rhodes,Milan,12,Silk Scarf,Accessories,1,95,95,30,65
+530,358,2026-06-27,Delivered,18,Anya Rhodes,Milan,5,Structured Bag,Bags,1,480,480,210,270
+531,359,2026-06-27,Delivered,18,Anya Rhodes,Milan,8,Satin Slip Top,Tops,1,140,140,50,90
+532,360,2026-06-27,Cancelled,15,Nina Cole,Berlin,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+533,361,2026-06-28,Delivered,21,Nina Bell,London,10,Pearl Necklace,Accessories,1,180,180,60,120
+534,362,2026-06-28,Delivered,43,Maya Rowe,London,4,Cashmere Knit,Knitwear,1,365,365,150,215
+535,363,2026-06-28,Delivered,25,Ines Hart,Paris,10,Pearl Necklace,Accessories,1,180,180,60,120
+536,363,2026-06-28,Delivered,25,Ines Hart,Paris,3,Gold Earrings,Accessories,1,250,250,80,170
+537,363,2026-06-28,Delivered,25,Ines Hart,Paris,4,Cashmere Knit,Knitwear,1,365,365,150,215
+538,364,2026-06-29,Delivered,9,Isla Frost,London,10,Pearl Necklace,Accessories,1,180,180,60,120
+539,365,2026-06-30,Delivered,21,Nina Bell,London,10,Pearl Necklace,Accessories,1,180,180,60,120
+540,366,2026-06-30,Delivered,94,Kian Rowe,Milan,3,Gold Earrings,Accessories,1,250,250,80,170
+541,366,2026-06-30,Delivered,94,Kian Rowe,Milan,4,Cashmere Knit,Knitwear,1,365,365,150,215
+542,366,2026-06-30,Delivered,94,Kian Rowe,Milan,12,Silk Scarf,Accessories,2,95,190,60,130
+543,367,2026-06-30,Delivered,22,Lena Vale,Milan,11,Wide-Leg Trousers,Trousers,2,260,520,200,320
+544,368,2026-06-30,Delivered,92,Eli Marsh,Milan,10,Pearl Necklace,Accessories,1,180,180,60,120
+545,369,2026-07-01,Delivered,10,Dana Bell,Paris,1,Aura Silk Dress,Dresses,1,430,430,190,240
+546,370,2026-07-02,Delivered,30,Omar Moss,Paris,3,Gold Earrings,Accessories,1,250,250,80,170
+547,371,2026-07-02,Delivered,68,Liam Rhodes,Paris,8,Satin Slip Top,Tops,2,140,280,100,180
+548,371,2026-07-02,Delivered,68,Liam Rhodes,Paris,3,Gold Earrings,Accessories,1,250,250,80,170
+549,372,2026-07-02,Delivered,1,Eli Cole,London,1,Aura Silk Dress,Dresses,1,430,430,190,240
+550,372,2026-07-02,Delivered,1,Eli Cole,London,5,Structured Bag,Bags,1,480,480,210,270
+551,373,2026-07-03,Delivered,120,Leo Moss,NYC,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+552,373,2026-07-03,Delivered,120,Leo Moss,NYC,5,Structured Bag,Bags,1,480,480,210,270
+553,374,2026-07-03,Delivered,68,Liam Rhodes,Paris,12,Silk Scarf,Accessories,1,95,95,30,65
+554,375,2026-07-03,Delivered,14,Dana Blake,NYC,3,Gold Earrings,Accessories,1,250,250,80,170
+555,376,2026-07-04,Delivered,11,Liam Shaw,Milan,1,Aura Silk Dress,Dresses,1,430,430,190,240
+556,377,2026-07-04,Delivered,10,Dana Bell,Paris,2,Linen Blazer,Outerwear,1,290,290,120,170
+557,378,2026-07-04,Delivered,15,Nina Cole,Berlin,1,Aura Silk Dress,Dresses,1,430,430,190,240
+558,378,2026-07-04,Delivered,15,Nina Cole,Berlin,3,Gold Earrings,Accessories,2,250,500,160,340
+559,379,2026-07-05,Delivered,25,Ines Hart,Paris,5,Structured Bag,Bags,2,480,960,420,540
+560,380,2026-07-05,Delivered,15,Nina Cole,Berlin,2,Linen Blazer,Outerwear,1,290,290,120,170
+561,380,2026-07-05,Delivered,15,Nina Cole,Berlin,5,Structured Bag,Bags,1,480,480,210,270
+562,381,2026-07-06,Delivered,6,Clara Cole,London,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+563,382,2026-07-07,Delivered,92,Eli Marsh,Milan,3,Gold Earrings,Accessories,1,250,250,80,170
+564,383,2026-07-07,Delivered,2,Liam Park,London,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+565,384,2026-07-07,Delivered,8,Dana Cole,Milan,10,Pearl Necklace,Accessories,1,180,180,60,120
+566,385,2026-07-09,Cancelled,24,Nina Frost,Paris,4,Cashmere Knit,Knitwear,1,365,365,150,215
+567,386,2026-07-09,Delivered,21,Nina Bell,London,7,Pleated Midi Skirt,Skirts,2,210,420,160,260
+568,387,2026-07-09,Delivered,7,Isla Vale,NYC,8,Satin Slip Top,Tops,1,140,140,50,90
+569,388,2026-07-10,Delivered,26,Arlo Park,Milan,9,Leather Loafers,Footwear,1,340,340,140,200
+570,388,2026-07-10,Delivered,26,Arlo Park,Milan,5,Structured Bag,Bags,2,480,960,420,540
+571,389,2026-07-10,Delivered,45,Liam Lowe,London,12,Silk Scarf,Accessories,1,95,95,30,65
+572,390,2026-07-10,Delivered,24,Nina Frost,Paris,1,Aura Silk Dress,Dresses,1,430,430,190,240
+573,390,2026-07-10,Delivered,24,Nina Frost,Paris,12,Silk Scarf,Accessories,1,95,95,30,65
+574,390,2026-07-10,Delivered,24,Nina Frost,Paris,5,Structured Bag,Bags,1,480,480,210,270
+575,391,2026-07-10,Delivered,12,Kian Quinn,NYC,3,Gold Earrings,Accessories,1,250,250,80,170
+576,391,2026-07-10,Delivered,12,Kian Quinn,NYC,4,Cashmere Knit,Knitwear,1,365,365,150,215
+577,391,2026-07-10,Delivered,12,Kian Quinn,NYC,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+578,392,2026-07-10,Delivered,42,Kira Park,London,2,Linen Blazer,Outerwear,1,290,290,120,170
+579,393,2026-07-11,Delivered,11,Liam Shaw,Milan,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+580,393,2026-07-11,Delivered,11,Liam Shaw,Milan,5,Structured Bag,Bags,1,480,480,210,270
+581,394,2026-07-11,Delivered,15,Nina Cole,Berlin,2,Linen Blazer,Outerwear,1,290,290,120,170
+582,395,2026-07-11,Delivered,148,Elara Sloan,London,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+583,396,2026-07-12,Delivered,17,Ravi Rowe,Milan,8,Satin Slip Top,Tops,1,140,140,50,90
+584,396,2026-07-12,Delivered,17,Ravi Rowe,Milan,3,Gold Earrings,Accessories,1,250,250,80,170
+585,396,2026-07-12,Delivered,17,Ravi Rowe,Milan,12,Silk Scarf,Accessories,1,95,95,30,65
+586,397,2026-07-12,Delivered,95,Ravi Knox,NYC,1,Aura Silk Dress,Dresses,1,430,430,190,240
+587,398,2026-07-12,Delivered,11,Liam Shaw,Milan,4,Cashmere Knit,Knitwear,2,365,730,300,430
+588,399,2026-07-12,Delivered,24,Nina Frost,Paris,2,Linen Blazer,Outerwear,1,290,290,120,170
+589,399,2026-07-12,Delivered,24,Nina Frost,Paris,4,Cashmere Knit,Knitwear,1,365,365,150,215
+590,400,2026-07-13,Delivered,1,Eli Cole,London,2,Linen Blazer,Outerwear,1,290,290,120,170
+591,401,2026-07-13,Delivered,79,Alina Sloan,London,4,Cashmere Knit,Knitwear,1,365,365,150,215
+592,402,2026-07-13,Cancelled,79,Alina Sloan,London,10,Pearl Necklace,Accessories,1,180,180,60,120
+593,402,2026-07-13,Cancelled,79,Alina Sloan,London,12,Silk Scarf,Accessories,1,95,95,30,65
+594,403,2026-07-14,Delivered,3,Maya Reed,London,9,Leather Loafers,Footwear,1,340,340,140,200
+595,403,2026-07-14,Delivered,3,Maya Reed,London,1,Aura Silk Dress,Dresses,2,430,860,380,480
+596,404,2026-07-14,Delivered,3,Maya Reed,London,1,Aura Silk Dress,Dresses,1,430,430,190,240
+597,405,2026-07-14,Delivered,5,Leo Hart,Milan,8,Satin Slip Top,Tops,1,140,140,50,90
+598,406,2026-07-14,Delivered,21,Nina Bell,London,4,Cashmere Knit,Knitwear,1,365,365,150,215
+599,407,2026-07-14,Delivered,5,Leo Hart,Milan,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+600,408,2026-07-15,Delivered,43,Maya Rowe,London,2,Linen Blazer,Outerwear,1,290,290,120,170
+601,408,2026-07-15,Delivered,43,Maya Rowe,London,3,Gold Earrings,Accessories,1,250,250,80,170
+602,409,2026-07-15,Delivered,129,Clara Marsh,Milan,1,Aura Silk Dress,Dresses,1,430,430,190,240
+603,409,2026-07-15,Delivered,129,Clara Marsh,Milan,10,Pearl Necklace,Accessories,2,180,360,120,240
+604,410,2026-07-15,Delivered,116,Lena Sloan,Milan,4,Cashmere Knit,Knitwear,1,365,365,150,215
+605,411,2026-07-15,Delivered,28,Elara Cole,Berlin,2,Linen Blazer,Outerwear,1,290,290,120,170
+606,411,2026-07-15,Delivered,28,Elara Cole,Berlin,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+607,412,2026-07-16,Delivered,14,Dana Blake,NYC,3,Gold Earrings,Accessories,1,250,250,80,170
+608,413,2026-07-16,Delivered,2,Liam Park,London,8,Satin Slip Top,Tops,1,140,140,50,90
+609,414,2026-07-17,Delivered,22,Lena Vale,Milan,8,Satin Slip Top,Tops,1,140,140,50,90
+610,415,2026-07-17,Delivered,66,Nina Quinn,Berlin,1,Aura Silk Dress,Dresses,1,430,430,190,240
+611,415,2026-07-17,Delivered,66,Nina Quinn,Berlin,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+612,416,2026-07-18,Delivered,16,Sofia Marsh,Milan,8,Satin Slip Top,Tops,1,140,140,50,90
+613,417,2026-07-18,Delivered,95,Ravi Knox,NYC,3,Gold Earrings,Accessories,1,250,250,80,170
+614,418,2026-07-18,Delivered,18,Anya Rhodes,Milan,4,Cashmere Knit,Knitwear,1,365,365,150,215
+615,419,2026-07-18,Delivered,45,Liam Lowe,London,3,Gold Earrings,Accessories,1,250,250,80,170
+616,419,2026-07-18,Delivered,45,Liam Lowe,London,5,Structured Bag,Bags,1,480,480,210,270
+617,420,2026-07-19,Delivered,48,Tara Bell,NYC,12,Silk Scarf,Accessories,1,95,95,30,65
+618,421,2026-07-19,Delivered,3,Maya Reed,London,3,Gold Earrings,Accessories,1,250,250,80,170
+619,422,2026-07-19,Delivered,19,Nina Knox,London,9,Leather Loafers,Footwear,1,340,340,140,200
+620,423,2026-07-21,Delivered,1,Eli Cole,London,8,Satin Slip Top,Tops,1,140,140,50,90
+621,423,2026-07-21,Delivered,1,Eli Cole,London,2,Linen Blazer,Outerwear,1,290,290,120,170
+622,424,2026-07-21,Delivered,13,Leila Bell,NYC,2,Linen Blazer,Outerwear,1,290,290,120,170
+623,425,2026-07-22,Delivered,25,Ines Hart,Paris,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+624,426,2026-07-22,Delivered,145,Elara Park,London,8,Satin Slip Top,Tops,2,140,280,100,180
+625,426,2026-07-22,Delivered,145,Elara Park,London,9,Leather Loafers,Footwear,1,340,340,140,200
+626,427,2026-07-22,Delivered,10,Dana Bell,Paris,6,Wool Trench Coat,Outerwear,1,620,620,280,340
+627,428,2026-07-23,Cancelled,105,Liam Marsh,Paris,4,Cashmere Knit,Knitwear,1,365,365,150,215
+628,428,2026-07-23,Cancelled,105,Liam Marsh,Paris,5,Structured Bag,Bags,1,480,480,210,270
+629,428,2026-07-23,Cancelled,105,Liam Marsh,Paris,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+630,429,2026-07-23,Delivered,22,Lena Vale,Milan,4,Cashmere Knit,Knitwear,1,365,365,150,215
+631,430,2026-07-23,Delivered,1,Eli Cole,London,8,Satin Slip Top,Tops,1,140,140,50,90
+632,431,2026-07-24,Delivered,22,Lena Vale,Milan,8,Satin Slip Top,Tops,2,140,280,100,180
+633,431,2026-07-24,Delivered,22,Lena Vale,Milan,1,Aura Silk Dress,Dresses,1,430,430,190,240
+634,431,2026-07-24,Delivered,22,Lena Vale,Milan,4,Cashmere Knit,Knitwear,1,365,365,150,215
+635,432,2026-07-24,Delivered,94,Kian Rowe,Milan,10,Pearl Necklace,Accessories,1,180,180,60,120
+636,433,2026-07-24,Delivered,109,Eli Blake,Paris,3,Gold Earrings,Accessories,1,250,250,80,170
+637,433,2026-07-24,Delivered,109,Eli Blake,Paris,6,Wool Trench Coat,Outerwear,1,620,620,280,340
+638,434,2026-07-25,Delivered,23,Omar Blake,Milan,5,Structured Bag,Bags,1,480,480,210,270
+639,435,2026-07-25,Delivered,11,Liam Shaw,Milan,1,Aura Silk Dress,Dresses,1,430,430,190,240
+640,435,2026-07-25,Delivered,11,Liam Shaw,Milan,5,Structured Bag,Bags,1,480,480,210,270
+641,436,2026-07-25,Delivered,11,Liam Shaw,Milan,8,Satin Slip Top,Tops,1,140,140,50,90
+642,437,2026-07-26,Delivered,16,Sofia Marsh,Milan,8,Satin Slip Top,Tops,1,140,140,50,90
+643,437,2026-07-26,Delivered,16,Sofia Marsh,Milan,3,Gold Earrings,Accessories,1,250,250,80,170
+644,438,2026-07-26,Delivered,5,Leo Hart,Milan,2,Linen Blazer,Outerwear,1,290,290,120,170
+645,439,2026-07-26,Delivered,28,Elara Cole,Berlin,1,Aura Silk Dress,Dresses,1,430,430,190,240
+646,439,2026-07-26,Delivered,28,Elara Cole,Berlin,2,Linen Blazer,Outerwear,1,290,290,120,170
+647,440,2026-07-26,Cancelled,110,Alina Lane,London,8,Satin Slip Top,Tops,1,140,140,50,90
+648,441,2026-07-27,Delivered,12,Kian Quinn,NYC,2,Linen Blazer,Outerwear,1,290,290,120,170
+649,441,2026-07-27,Delivered,12,Kian Quinn,NYC,10,Pearl Necklace,Accessories,1,180,180,60,120
+650,442,2026-07-27,Cancelled,14,Dana Blake,NYC,9,Leather Loafers,Footwear,1,340,340,140,200
+651,443,2026-07-27,Delivered,68,Liam Rhodes,Paris,1,Aura Silk Dress,Dresses,1,430,430,190,240
+652,444,2026-07-27,Delivered,4,Anya Park,NYC,1,Aura Silk Dress,Dresses,1,430,430,190,240
+653,444,2026-07-27,Delivered,4,Anya Park,NYC,3,Gold Earrings,Accessories,1,250,250,80,170
+654,445,2026-07-28,Delivered,48,Tara Bell,NYC,6,Wool Trench Coat,Outerwear,1,620,620,280,340
+655,446,2026-07-28,Cancelled,24,Nina Frost,Paris,8,Satin Slip Top,Tops,1,140,140,50,90
+656,447,2026-07-28,Delivered,129,Clara Marsh,Milan,8,Satin Slip Top,Tops,1,140,140,50,90
+657,448,2026-07-29,Delivered,12,Kian Quinn,NYC,8,Satin Slip Top,Tops,1,140,140,50,90
+658,449,2026-07-29,Delivered,25,Ines Hart,Paris,3,Gold Earrings,Accessories,1,250,250,80,170
+659,449,2026-07-29,Delivered,25,Ines Hart,Paris,12,Silk Scarf,Accessories,1,95,95,30,65
+660,450,2026-07-29,Delivered,5,Leo Hart,Milan,9,Leather Loafers,Footwear,2,340,680,280,400
+661,450,2026-07-29,Delivered,5,Leo Hart,Milan,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+662,451,2026-07-29,Delivered,23,Omar Blake,Milan,4,Cashmere Knit,Knitwear,1,365,365,150,215
+663,452,2026-07-30,Delivered,1,Eli Cole,London,9,Leather Loafers,Footwear,1,340,340,140,200
+664,453,2026-07-30,Delivered,94,Kian Rowe,Milan,4,Cashmere Knit,Knitwear,1,365,365,150,215
+665,453,2026-07-30,Delivered,94,Kian Rowe,Milan,5,Structured Bag,Bags,1,480,480,210,270
+666,454,2026-07-30,Delivered,18,Anya Rhodes,Milan,1,Aura Silk Dress,Dresses,1,430,430,190,240
+667,455,2026-07-30,Delivered,17,Ravi Rowe,Milan,10,Pearl Necklace,Accessories,1,180,180,60,120
+668,455,2026-07-30,Delivered,17,Ravi Rowe,Milan,5,Structured Bag,Bags,1,480,480,210,270
+669,456,2026-08-01,Delivered,48,Tara Bell,NYC,8,Satin Slip Top,Tops,1,140,140,50,90
+670,457,2026-08-01,Delivered,22,Lena Vale,Milan,5,Structured Bag,Bags,1,480,480,210,270
+671,457,2026-08-01,Delivered,22,Lena Vale,Milan,6,Wool Trench Coat,Outerwear,1,620,620,280,340
+672,458,2026-08-01,Delivered,62,Eli Park,London,4,Cashmere Knit,Knitwear,1,365,365,150,215
+673,459,2026-08-02,Delivered,24,Nina Frost,Paris,1,Aura Silk Dress,Dresses,1,430,430,190,240
+674,459,2026-08-02,Delivered,24,Nina Frost,Paris,2,Linen Blazer,Outerwear,1,290,290,120,170
+675,459,2026-08-02,Delivered,24,Nina Frost,Paris,4,Cashmere Knit,Knitwear,1,365,365,150,215
+676,460,2026-08-02,Delivered,120,Leo Moss,NYC,1,Aura Silk Dress,Dresses,1,430,430,190,240
+677,461,2026-08-02,Delivered,120,Leo Moss,NYC,4,Cashmere Knit,Knitwear,1,365,365,150,215
+678,462,2026-08-03,Delivered,12,Kian Quinn,NYC,5,Structured Bag,Bags,1,480,480,210,270
+679,463,2026-08-03,Delivered,110,Alina Lane,London,3,Gold Earrings,Accessories,1,250,250,80,170
+680,464,2026-08-03,Delivered,105,Liam Marsh,Paris,1,Aura Silk Dress,Dresses,1,430,430,190,240
+681,464,2026-08-03,Delivered,105,Liam Marsh,Paris,10,Pearl Necklace,Accessories,1,180,180,60,120
+682,465,2026-08-04,Delivered,127,Theo Moss,NYC,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+683,466,2026-08-04,Delivered,24,Nina Frost,Paris,12,Silk Scarf,Accessories,1,95,95,30,65
+684,467,2026-08-05,Delivered,66,Nina Quinn,Berlin,10,Pearl Necklace,Accessories,2,180,360,120,240
+685,468,2026-08-05,Delivered,105,Liam Marsh,Paris,2,Linen Blazer,Outerwear,1,290,290,120,170
+686,469,2026-08-06,Delivered,5,Leo Hart,Milan,2,Linen Blazer,Outerwear,2,290,580,240,340
+687,469,2026-08-06,Delivered,5,Leo Hart,Milan,10,Pearl Necklace,Accessories,1,180,180,60,120
+688,470,2026-08-06,Delivered,12,Kian Quinn,NYC,3,Gold Earrings,Accessories,1,250,250,80,170
+689,471,2026-08-06,Delivered,87,Arlo Rowe,Milan,10,Pearl Necklace,Accessories,1,180,180,60,120
+690,471,2026-08-06,Delivered,87,Arlo Rowe,Milan,4,Cashmere Knit,Knitwear,1,365,365,150,215
+691,472,2026-08-07,Delivered,94,Kian Rowe,Milan,2,Linen Blazer,Outerwear,1,290,290,120,170
+692,472,2026-08-07,Delivered,94,Kian Rowe,Milan,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+693,473,2026-08-07,Delivered,7,Isla Vale,NYC,5,Structured Bag,Bags,1,480,480,210,270
+694,474,2026-08-08,Delivered,7,Isla Vale,NYC,2,Linen Blazer,Outerwear,1,290,290,120,170
+695,474,2026-08-08,Delivered,7,Isla Vale,NYC,6,Wool Trench Coat,Outerwear,2,620,1240,560,680
+696,475,2026-08-09,Delivered,22,Lena Vale,Milan,4,Cashmere Knit,Knitwear,1,365,365,150,215
+697,476,2026-08-09,Delivered,105,Liam Marsh,Paris,1,Aura Silk Dress,Dresses,1,430,430,190,240
+698,477,2026-08-10,Delivered,78,Isla Quinn,Paris,1,Aura Silk Dress,Dresses,1,430,430,190,240
+699,478,2026-08-10,Delivered,18,Anya Rhodes,Milan,3,Gold Earrings,Accessories,1,250,250,80,170
+700,479,2026-08-10,Delivered,6,Clara Cole,London,9,Leather Loafers,Footwear,1,340,340,140,200
+701,479,2026-08-10,Delivered,6,Clara Cole,London,10,Pearl Necklace,Accessories,1,180,180,60,120
+702,480,2026-08-11,Delivered,33,Isla Bell,Milan,6,Wool Trench Coat,Outerwear,1,620,620,280,340
+703,481,2026-08-11,Cancelled,25,Ines Hart,Paris,8,Satin Slip Top,Tops,1,140,140,50,90
+704,482,2026-08-12,Delivered,94,Kian Rowe,Milan,8,Satin Slip Top,Tops,1,140,140,50,90
+705,482,2026-08-12,Delivered,94,Kian Rowe,Milan,10,Pearl Necklace,Accessories,1,180,180,60,120
+706,482,2026-08-12,Delivered,94,Kian Rowe,Milan,3,Gold Earrings,Accessories,1,250,250,80,170
+707,483,2026-08-12,Delivered,19,Nina Knox,London,4,Cashmere Knit,Knitwear,1,365,365,150,215
+708,484,2026-08-13,Delivered,109,Eli Blake,Paris,1,Aura Silk Dress,Dresses,1,430,430,190,240
+709,485,2026-08-13,Delivered,11,Liam Shaw,Milan,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+710,486,2026-08-14,Cancelled,17,Ravi Rowe,Milan,1,Aura Silk Dress,Dresses,1,430,430,190,240
+711,486,2026-08-14,Cancelled,17,Ravi Rowe,Milan,3,Gold Earrings,Accessories,1,250,250,80,170
+712,487,2026-08-14,Cancelled,12,Kian Quinn,NYC,12,Silk Scarf,Accessories,1,95,95,30,65
+713,488,2026-08-14,Delivered,1,Eli Cole,London,9,Leather Loafers,Footwear,1,340,340,140,200
+714,488,2026-08-14,Delivered,1,Eli Cole,London,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+715,489,2026-08-14,Delivered,73,Ines Reed,NYC,12,Silk Scarf,Accessories,1,95,95,30,65
+716,490,2026-08-15,Delivered,9,Isla Frost,London,1,Aura Silk Dress,Dresses,1,430,430,190,240
+717,491,2026-08-15,Delivered,3,Maya Reed,London,2,Linen Blazer,Outerwear,1,290,290,120,170
+718,492,2026-08-15,Delivered,22,Lena Vale,Milan,12,Silk Scarf,Accessories,1,95,95,30,65
+719,493,2026-08-15,Delivered,24,Nina Frost,Paris,9,Leather Loafers,Footwear,1,340,340,140,200
+720,494,2026-08-15,Delivered,4,Anya Park,NYC,1,Aura Silk Dress,Dresses,1,430,430,190,240
+721,494,2026-08-15,Delivered,4,Anya Park,NYC,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+722,494,2026-08-15,Delivered,4,Anya Park,NYC,4,Cashmere Knit,Knitwear,1,365,365,150,215
+723,495,2026-08-16,Delivered,17,Ravi Rowe,Milan,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+724,496,2026-08-17,Cancelled,21,Nina Bell,London,3,Gold Earrings,Accessories,1,250,250,80,170
+725,497,2026-08-17,Delivered,68,Liam Rhodes,Paris,1,Aura Silk Dress,Dresses,1,430,430,190,240
+726,497,2026-08-17,Delivered,68,Liam Rhodes,Paris,3,Gold Earrings,Accessories,1,250,250,80,170
+727,498,2026-08-17,Delivered,14,Dana Blake,NYC,4,Cashmere Knit,Knitwear,1,365,365,150,215
+728,499,2026-08-17,Delivered,24,Nina Frost,Paris,1,Aura Silk Dress,Dresses,1,430,430,190,240
+729,500,2026-08-17,Delivered,33,Isla Bell,Milan,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+730,500,2026-08-17,Delivered,33,Isla Bell,Milan,5,Structured Bag,Bags,1,480,480,210,270
+731,501,2026-08-18,Delivered,145,Elara Park,London,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+732,502,2026-08-19,Delivered,120,Leo Moss,NYC,9,Leather Loafers,Footwear,1,340,340,140,200
+733,503,2026-08-19,Delivered,24,Nina Frost,Paris,12,Silk Scarf,Accessories,1,95,95,30,65
+734,504,2026-08-19,Delivered,109,Eli Blake,Paris,1,Aura Silk Dress,Dresses,1,430,430,190,240
+735,505,2026-08-19,Delivered,95,Ravi Knox,NYC,5,Structured Bag,Bags,2,480,960,420,540
+736,505,2026-08-19,Delivered,95,Ravi Knox,NYC,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+737,506,2026-08-19,Delivered,94,Kian Rowe,Milan,1,Aura Silk Dress,Dresses,1,430,430,190,240
+738,507,2026-08-20,Delivered,120,Leo Moss,NYC,2,Linen Blazer,Outerwear,1,290,290,120,170
+739,508,2026-08-20,Delivered,127,Theo Moss,NYC,2,Linen Blazer,Outerwear,1,290,290,120,170
+740,509,2026-08-20,Delivered,94,Kian Rowe,Milan,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+741,510,2026-08-20,Delivered,137,Dana Shaw,NYC,6,Wool Trench Coat,Outerwear,1,620,620,280,340
+742,511,2026-08-21,Delivered,105,Liam Marsh,Paris,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+743,512,2026-08-22,Delivered,63,Noor Rhodes,NYC,4,Cashmere Knit,Knitwear,2,365,730,300,430
+744,513,2026-08-23,Delivered,129,Clara Marsh,Milan,1,Aura Silk Dress,Dresses,1,430,430,190,240
+745,514,2026-08-23,Delivered,82,Mira Rowe,London,10,Pearl Necklace,Accessories,1,180,180,60,120
+746,515,2026-08-23,Delivered,79,Alina Sloan,London,1,Aura Silk Dress,Dresses,1,430,430,190,240
+747,515,2026-08-23,Delivered,79,Alina Sloan,London,2,Linen Blazer,Outerwear,1,290,290,120,170
+748,516,2026-08-23,Delivered,2,Liam Park,London,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+749,517,2026-08-23,Delivered,14,Dana Blake,NYC,10,Pearl Necklace,Accessories,1,180,180,60,120
+750,517,2026-08-23,Delivered,14,Dana Blake,NYC,4,Cashmere Knit,Knitwear,1,365,365,150,215
+751,518,2026-08-24,Delivered,13,Leila Bell,NYC,10,Pearl Necklace,Accessories,1,180,180,60,120
+752,519,2026-08-24,Delivered,145,Elara Park,London,10,Pearl Necklace,Accessories,1,180,180,60,120
+753,520,2026-08-24,Delivered,6,Clara Cole,London,8,Satin Slip Top,Tops,1,140,140,50,90
+754,521,2026-08-25,Delivered,5,Leo Hart,Milan,1,Aura Silk Dress,Dresses,1,430,430,190,240
+755,521,2026-08-25,Delivered,5,Leo Hart,Milan,5,Structured Bag,Bags,1,480,480,210,270
+756,522,2026-08-26,Delivered,20,Ines Cole,Paris,3,Gold Earrings,Accessories,1,250,250,80,170
+757,523,2026-08-26,Delivered,19,Nina Knox,London,2,Linen Blazer,Outerwear,1,290,290,120,170
+758,524,2026-08-27,Delivered,3,Maya Reed,London,3,Gold Earrings,Accessories,1,250,250,80,170
+759,525,2026-08-27,Delivered,3,Maya Reed,London,2,Linen Blazer,Outerwear,1,290,290,120,170
+760,525,2026-08-27,Delivered,3,Maya Reed,London,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+761,526,2026-08-28,Delivered,38,Dana Hale,Berlin,9,Leather Loafers,Footwear,1,340,340,140,200
+762,527,2026-08-28,Delivered,92,Eli Marsh,Milan,3,Gold Earrings,Accessories,1,250,250,80,170
+763,528,2026-08-28,Delivered,84,Noah Hale,Paris,4,Cashmere Knit,Knitwear,1,365,365,150,215
+764,529,2026-08-28,Delivered,11,Liam Shaw,Milan,4,Cashmere Knit,Knitwear,1,365,365,150,215
+765,530,2026-08-30,Delivered,97,Mira Vale,Berlin,3,Gold Earrings,Accessories,1,250,250,80,170
+766,531,2026-08-30,Cancelled,6,Clara Cole,London,5,Structured Bag,Bags,1,480,480,210,270
+767,532,2026-08-30,Delivered,94,Kian Rowe,Milan,2,Linen Blazer,Outerwear,1,290,290,120,170
+768,532,2026-08-30,Delivered,94,Kian Rowe,Milan,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+769,533,2026-08-30,Delivered,18,Anya Rhodes,Milan,5,Structured Bag,Bags,1,480,480,210,270
+770,534,2026-08-30,Delivered,79,Alina Sloan,London,8,Satin Slip Top,Tops,1,140,140,50,90
+771,535,2026-09-01,Cancelled,25,Ines Hart,Paris,9,Leather Loafers,Footwear,2,340,680,280,400
+772,536,2026-09-02,Delivered,45,Liam Lowe,London,10,Pearl Necklace,Accessories,1,180,180,60,120
+773,537,2026-09-02,Delivered,25,Ines Hart,Paris,4,Cashmere Knit,Knitwear,1,365,365,150,215
+774,538,2026-09-03,Delivered,18,Anya Rhodes,Milan,3,Gold Earrings,Accessories,1,250,250,80,170
+775,539,2026-09-03,Delivered,16,Sofia Marsh,Milan,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+776,540,2026-09-03,Delivered,137,Dana Shaw,NYC,1,Aura Silk Dress,Dresses,1,430,430,190,240
+777,541,2026-09-03,Delivered,21,Nina Bell,London,1,Aura Silk Dress,Dresses,1,430,430,190,240
+778,541,2026-09-03,Delivered,21,Nina Bell,London,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+779,542,2026-09-04,Cancelled,23,Omar Blake,Milan,1,Aura Silk Dress,Dresses,1,430,430,190,240
+780,543,2026-09-04,Delivered,63,Noor Rhodes,NYC,1,Aura Silk Dress,Dresses,2,430,860,380,480
+781,544,2026-09-04,Delivered,78,Isla Quinn,Paris,3,Gold Earrings,Accessories,1,250,250,80,170
+782,545,2026-09-04,Delivered,143,Noor Cole,NYC,5,Structured Bag,Bags,1,480,480,210,270
+783,546,2026-09-05,Delivered,116,Lena Sloan,Milan,2,Linen Blazer,Outerwear,2,290,580,240,340
+784,546,2026-09-05,Delivered,116,Lena Sloan,Milan,3,Gold Earrings,Accessories,1,250,250,80,170
+785,547,2026-09-05,Delivered,18,Anya Rhodes,Milan,5,Structured Bag,Bags,2,480,960,420,540
+786,548,2026-09-06,Cancelled,80,Liam Cole,NYC,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+787,549,2026-09-06,Delivered,2,Liam Park,London,2,Linen Blazer,Outerwear,1,290,290,120,170
+788,550,2026-09-07,Delivered,28,Elara Cole,Berlin,1,Aura Silk Dress,Dresses,1,430,430,190,240
+789,550,2026-09-07,Delivered,28,Elara Cole,Berlin,3,Gold Earrings,Accessories,1,250,250,80,170
+790,550,2026-09-07,Delivered,28,Elara Cole,Berlin,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+791,551,2026-09-07,Delivered,23,Omar Blake,Milan,1,Aura Silk Dress,Dresses,1,430,430,190,240
+792,552,2026-09-07,Delivered,38,Dana Hale,Berlin,10,Pearl Necklace,Accessories,1,180,180,60,120
+793,552,2026-09-07,Delivered,38,Dana Hale,Berlin,3,Gold Earrings,Accessories,2,250,500,160,340
+794,553,2026-09-08,Delivered,6,Clara Cole,London,9,Leather Loafers,Footwear,1,340,340,140,200
+795,554,2026-09-09,Delivered,1,Eli Cole,London,1,Aura Silk Dress,Dresses,1,430,430,190,240
+796,555,2026-09-09,Delivered,68,Liam Rhodes,Paris,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+797,556,2026-09-09,Delivered,1,Eli Cole,London,10,Pearl Necklace,Accessories,1,180,180,60,120
+798,556,2026-09-09,Delivered,1,Eli Cole,London,5,Structured Bag,Bags,1,480,480,210,270
+799,557,2026-09-09,Delivered,109,Eli Blake,Paris,1,Aura Silk Dress,Dresses,1,430,430,190,240
+800,557,2026-09-09,Delivered,109,Eli Blake,Paris,6,Wool Trench Coat,Outerwear,1,620,620,280,340
+801,558,2026-09-09,Delivered,14,Dana Blake,NYC,9,Leather Loafers,Footwear,1,340,340,140,200
+802,559,2026-09-10,Delivered,120,Leo Moss,NYC,3,Gold Earrings,Accessories,2,250,500,160,340
+803,559,2026-09-10,Delivered,120,Leo Moss,NYC,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+804,560,2026-09-10,Delivered,75,Leila Knox,Milan,1,Aura Silk Dress,Dresses,1,430,430,190,240
+805,561,2026-09-10,Delivered,25,Ines Hart,Paris,5,Structured Bag,Bags,1,480,480,210,270
+806,562,2026-09-11,Delivered,25,Ines Hart,Paris,4,Cashmere Knit,Knitwear,1,365,365,150,215
+807,563,2026-09-11,Delivered,19,Nina Knox,London,10,Pearl Necklace,Accessories,1,180,180,60,120
+808,564,2026-09-11,Cancelled,62,Eli Park,London,1,Aura Silk Dress,Dresses,1,430,430,190,240
+809,564,2026-09-11,Cancelled,62,Eli Park,London,2,Linen Blazer,Outerwear,1,290,290,120,170
+810,565,2026-09-11,Delivered,116,Lena Sloan,Milan,6,Wool Trench Coat,Outerwear,2,620,1240,560,680
+811,566,2026-09-12,Delivered,75,Leila Knox,Milan,4,Cashmere Knit,Knitwear,1,365,365,150,215
+812,567,2026-09-12,Delivered,11,Liam Shaw,Milan,1,Aura Silk Dress,Dresses,1,430,430,190,240
+813,568,2026-09-12,Delivered,10,Dana Bell,Paris,2,Linen Blazer,Outerwear,1,290,290,120,170
+814,569,2026-09-12,Delivered,23,Omar Blake,Milan,2,Linen Blazer,Outerwear,1,290,290,120,170
+815,570,2026-09-12,Delivered,13,Leila Bell,NYC,9,Leather Loafers,Footwear,1,340,340,140,200
+816,570,2026-09-12,Delivered,13,Leila Bell,NYC,4,Cashmere Knit,Knitwear,2,365,730,300,430
+817,571,2026-09-12,Delivered,10,Dana Bell,Paris,2,Linen Blazer,Outerwear,1,290,290,120,170
+818,572,2026-09-12,Delivered,107,Clara Frost,Paris,2,Linen Blazer,Outerwear,2,290,580,240,340
+819,573,2026-09-13,Delivered,19,Nina Knox,London,1,Aura Silk Dress,Dresses,1,430,430,190,240
+820,574,2026-09-13,Delivered,126,Mira Shaw,Milan,4,Cashmere Knit,Knitwear,1,365,365,150,215
+821,575,2026-09-13,Delivered,5,Leo Hart,Milan,8,Satin Slip Top,Tops,1,140,140,50,90
+822,575,2026-09-13,Delivered,5,Leo Hart,Milan,4,Cashmere Knit,Knitwear,1,365,365,150,215
+823,576,2026-09-13,Delivered,139,Leo Frost,Paris,3,Gold Earrings,Accessories,1,250,250,80,170
+824,576,2026-09-13,Delivered,139,Leo Frost,Paris,5,Structured Bag,Bags,2,480,960,420,540
+825,577,2026-09-14,Delivered,18,Anya Rhodes,Milan,2,Linen Blazer,Outerwear,1,290,290,120,170
+826,578,2026-09-14,Delivered,78,Isla Quinn,Paris,4,Cashmere Knit,Knitwear,1,365,365,150,215
+827,579,2026-09-14,Delivered,42,Kira Park,London,3,Gold Earrings,Accessories,1,250,250,80,170
+828,580,2026-09-15,Delivered,9,Isla Frost,London,2,Linen Blazer,Outerwear,1,290,290,120,170
+829,580,2026-09-15,Delivered,9,Isla Frost,London,10,Pearl Necklace,Accessories,1,180,180,60,120
+830,581,2026-09-15,Delivered,94,Kian Rowe,Milan,12,Silk Scarf,Accessories,2,95,190,60,130
+831,582,2026-09-15,Delivered,2,Liam Park,London,9,Leather Loafers,Footwear,1,340,340,140,200
+832,583,2026-09-16,Delivered,97,Mira Vale,Berlin,6,Wool Trench Coat,Outerwear,1,620,620,280,340
+833,584,2026-09-16,Delivered,17,Ravi Rowe,Milan,5,Structured Bag,Bags,1,480,480,210,270
+834,584,2026-09-16,Delivered,17,Ravi Rowe,Milan,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+835,585,2026-09-17,Cancelled,93,Mira Blake,Milan,4,Cashmere Knit,Knitwear,1,365,365,150,215
+836,586,2026-09-17,Delivered,1,Eli Cole,London,2,Linen Blazer,Outerwear,1,290,290,120,170
+837,586,2026-09-17,Delivered,1,Eli Cole,London,3,Gold Earrings,Accessories,1,250,250,80,170
+838,586,2026-09-17,Delivered,1,Eli Cole,London,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+839,587,2026-09-18,Delivered,93,Mira Blake,Milan,5,Structured Bag,Bags,1,480,480,210,270
+840,588,2026-09-18,Delivered,25,Ines Hart,Paris,4,Cashmere Knit,Knitwear,1,365,365,150,215
+841,589,2026-09-18,Delivered,68,Liam Rhodes,Paris,8,Satin Slip Top,Tops,1,140,140,50,90
+842,590,2026-09-18,Delivered,2,Liam Park,London,2,Linen Blazer,Outerwear,1,290,290,120,170
+843,590,2026-09-18,Delivered,2,Liam Park,London,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+844,591,2026-09-19,Delivered,21,Nina Bell,London,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+845,591,2026-09-19,Delivered,21,Nina Bell,London,4,Cashmere Knit,Knitwear,1,365,365,150,215
+846,592,2026-09-19,Delivered,5,Leo Hart,Milan,3,Gold Earrings,Accessories,1,250,250,80,170
+847,592,2026-09-19,Delivered,5,Leo Hart,Milan,7,Pleated Midi Skirt,Skirts,2,210,420,160,260
+848,593,2026-09-20,Delivered,145,Elara Park,London,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+849,594,2026-09-20,Delivered,78,Isla Quinn,Paris,1,Aura Silk Dress,Dresses,1,430,430,190,240
+850,594,2026-09-20,Delivered,78,Isla Quinn,Paris,4,Cashmere Knit,Knitwear,2,365,730,300,430
+851,595,2026-09-20,Delivered,105,Liam Marsh,Paris,6,Wool Trench Coat,Outerwear,1,620,620,280,340
+852,596,2026-09-21,Delivered,20,Ines Cole,Paris,8,Satin Slip Top,Tops,1,140,140,50,90
+853,597,2026-09-21,Delivered,108,Anya Hale,Paris,10,Pearl Necklace,Accessories,1,180,180,60,120
+854,597,2026-09-21,Delivered,108,Anya Hale,Paris,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+855,598,2026-09-21,Delivered,11,Liam Shaw,Milan,1,Aura Silk Dress,Dresses,1,430,430,190,240
+856,599,2026-09-21,Delivered,1,Eli Cole,London,1,Aura Silk Dress,Dresses,1,430,430,190,240
+857,600,2026-09-21,Delivered,78,Isla Quinn,Paris,1,Aura Silk Dress,Dresses,1,430,430,190,240
+858,600,2026-09-21,Delivered,78,Isla Quinn,Paris,12,Silk Scarf,Accessories,1,95,95,30,65
+859,601,2026-09-22,Delivered,14,Dana Blake,NYC,3,Gold Earrings,Accessories,1,250,250,80,170
+860,602,2026-09-23,Delivered,148,Elara Sloan,London,8,Satin Slip Top,Tops,1,140,140,50,90
+861,602,2026-09-23,Delivered,148,Elara Sloan,London,12,Silk Scarf,Accessories,2,95,190,60,130
+862,602,2026-09-23,Delivered,148,Elara Sloan,London,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+863,603,2026-09-23,Cancelled,30,Omar Moss,Paris,1,Aura Silk Dress,Dresses,2,430,860,380,480
+864,604,2026-09-23,Delivered,3,Maya Reed,London,7,Pleated Midi Skirt,Skirts,2,210,420,160,260
+865,605,2026-09-23,Delivered,6,Clara Cole,London,9,Leather Loafers,Footwear,1,340,340,140,200
+866,605,2026-09-23,Delivered,6,Clara Cole,London,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+867,606,2026-09-24,Delivered,97,Mira Vale,Berlin,1,Aura Silk Dress,Dresses,1,430,430,190,240
+868,607,2026-09-24,Delivered,25,Ines Hart,Paris,11,Wide-Leg Trousers,Trousers,2,260,520,200,320
+869,608,2026-09-24,Delivered,33,Isla Bell,Milan,3,Gold Earrings,Accessories,1,250,250,80,170
+870,609,2026-09-25,Delivered,6,Clara Cole,London,2,Linen Blazer,Outerwear,1,290,290,120,170
+871,610,2026-09-25,Cancelled,120,Leo Moss,NYC,10,Pearl Necklace,Accessories,1,180,180,60,120
+872,611,2026-09-25,Delivered,82,Mira Rowe,London,4,Cashmere Knit,Knitwear,1,365,365,150,215
+873,612,2026-09-25,Delivered,20,Ines Cole,Paris,1,Aura Silk Dress,Dresses,1,430,430,190,240
+874,612,2026-09-25,Delivered,20,Ines Cole,Paris,4,Cashmere Knit,Knitwear,1,365,365,150,215
+875,613,2026-09-25,Delivered,137,Dana Shaw,NYC,3,Gold Earrings,Accessories,1,250,250,80,170
+876,613,2026-09-25,Delivered,137,Dana Shaw,NYC,4,Cashmere Knit,Knitwear,1,365,365,150,215
+877,614,2026-09-25,Delivered,10,Dana Bell,Paris,2,Linen Blazer,Outerwear,1,290,290,120,170
+878,614,2026-09-25,Delivered,10,Dana Bell,Paris,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+879,615,2026-09-25,Delivered,84,Noah Hale,Paris,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+880,615,2026-09-25,Delivered,84,Noah Hale,Paris,12,Silk Scarf,Accessories,1,95,95,30,65
+881,615,2026-09-25,Delivered,84,Noah Hale,Paris,4,Cashmere Knit,Knitwear,1,365,365,150,215
+882,616,2026-09-26,Delivered,8,Dana Cole,Milan,8,Satin Slip Top,Tops,1,140,140,50,90
+883,616,2026-09-26,Delivered,8,Dana Cole,Milan,1,Aura Silk Dress,Dresses,1,430,430,190,240
+884,616,2026-09-26,Delivered,8,Dana Cole,Milan,2,Linen Blazer,Outerwear,1,290,290,120,170
+885,617,2026-09-26,Delivered,19,Nina Knox,London,8,Satin Slip Top,Tops,1,140,140,50,90
+886,618,2026-09-26,Delivered,21,Nina Bell,London,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+887,618,2026-09-26,Delivered,21,Nina Bell,London,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+888,619,2026-09-27,Delivered,12,Kian Quinn,NYC,9,Leather Loafers,Footwear,1,340,340,140,200
+889,620,2026-09-27,Cancelled,120,Leo Moss,NYC,3,Gold Earrings,Accessories,2,250,500,160,340
+890,621,2026-09-28,Delivered,109,Eli Blake,Paris,2,Linen Blazer,Outerwear,1,290,290,120,170
+891,622,2026-09-28,Delivered,25,Ines Hart,Paris,4,Cashmere Knit,Knitwear,1,365,365,150,215
+892,622,2026-09-28,Delivered,25,Ines Hart,Paris,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+893,623,2026-09-28,Delivered,7,Isla Vale,NYC,1,Aura Silk Dress,Dresses,1,430,430,190,240
+894,624,2026-09-28,Delivered,13,Leila Bell,NYC,12,Silk Scarf,Accessories,1,95,95,30,65
+895,625,2026-09-28,Delivered,6,Clara Cole,London,1,Aura Silk Dress,Dresses,1,430,430,190,240
+896,626,2026-09-30,Delivered,58,Elara Frost,London,5,Structured Bag,Bags,1,480,480,210,270
+897,626,2026-09-30,Delivered,58,Elara Frost,London,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+898,627,2026-09-30,Delivered,73,Ines Reed,NYC,1,Aura Silk Dress,Dresses,1,430,430,190,240
+899,628,2026-09-30,Delivered,17,Ravi Rowe,Milan,8,Satin Slip Top,Tops,1,140,140,50,90
+900,629,2026-10-01,Delivered,126,Mira Shaw,Milan,1,Aura Silk Dress,Dresses,1,430,430,190,240
+901,630,2026-10-02,Delivered,4,Anya Park,NYC,9,Leather Loafers,Footwear,1,340,340,140,200
+902,630,2026-10-02,Delivered,4,Anya Park,NYC,2,Linen Blazer,Outerwear,1,290,290,120,170
+903,630,2026-10-02,Delivered,4,Anya Park,NYC,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+904,631,2026-10-02,Delivered,5,Leo Hart,Milan,9,Leather Loafers,Footwear,1,340,340,140,200
+905,631,2026-10-02,Delivered,5,Leo Hart,Milan,5,Structured Bag,Bags,1,480,480,210,270
+906,632,2026-10-02,Delivered,9,Isla Frost,London,8,Satin Slip Top,Tops,1,140,140,50,90
+907,633,2026-10-03,Delivered,10,Dana Bell,Paris,4,Cashmere Knit,Knitwear,1,365,365,150,215
+908,634,2026-10-03,Delivered,6,Clara Cole,London,3,Gold Earrings,Accessories,1,250,250,80,170
+909,634,2026-10-03,Delivered,6,Clara Cole,London,12,Silk Scarf,Accessories,1,95,95,30,65
+910,635,2026-10-03,Delivered,127,Theo Moss,NYC,1,Aura Silk Dress,Dresses,1,430,430,190,240
+911,636,2026-10-03,Delivered,71,Vera Marsh,Berlin,10,Pearl Necklace,Accessories,1,180,180,60,120
+912,636,2026-10-03,Delivered,71,Vera Marsh,Berlin,4,Cashmere Knit,Knitwear,1,365,365,150,215
+913,636,2026-10-03,Delivered,71,Vera Marsh,Berlin,5,Structured Bag,Bags,1,480,480,210,270
+914,637,2026-10-04,Delivered,22,Lena Vale,Milan,10,Pearl Necklace,Accessories,1,180,180,60,120
+915,637,2026-10-04,Delivered,22,Lena Vale,Milan,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+916,638,2026-10-05,Delivered,79,Alina Sloan,London,3,Gold Earrings,Accessories,1,250,250,80,170
+917,639,2026-10-05,Delivered,25,Ines Hart,Paris,8,Satin Slip Top,Tops,1,140,140,50,90
+918,640,2026-10-06,Delivered,2,Liam Park,London,10,Pearl Necklace,Accessories,2,180,360,120,240
+919,640,2026-10-06,Delivered,2,Liam Park,London,4,Cashmere Knit,Knitwear,1,365,365,150,215
+920,641,2026-10-06,Delivered,5,Leo Hart,Milan,1,Aura Silk Dress,Dresses,1,430,430,190,240
+921,641,2026-10-06,Delivered,5,Leo Hart,Milan,2,Linen Blazer,Outerwear,1,290,290,120,170
+922,641,2026-10-06,Delivered,5,Leo Hart,Milan,12,Silk Scarf,Accessories,2,95,190,60,130
+923,642,2026-10-06,Delivered,92,Eli Marsh,Milan,4,Cashmere Knit,Knitwear,1,365,365,150,215
+924,643,2026-10-06,Delivered,23,Omar Blake,Milan,8,Satin Slip Top,Tops,1,140,140,50,90
+925,644,2026-10-07,Cancelled,93,Mira Blake,Milan,8,Satin Slip Top,Tops,1,140,140,50,90
+926,645,2026-10-07,Delivered,87,Arlo Rowe,Milan,4,Cashmere Knit,Knitwear,1,365,365,150,215
+927,645,2026-10-07,Delivered,87,Arlo Rowe,Milan,6,Wool Trench Coat,Outerwear,1,620,620,280,340
+928,646,2026-10-08,Delivered,16,Sofia Marsh,Milan,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+929,647,2026-10-08,Delivered,24,Nina Frost,Paris,3,Gold Earrings,Accessories,1,250,250,80,170
+930,648,2026-10-09,Cancelled,2,Liam Park,London,9,Leather Loafers,Footwear,1,340,340,140,200
+931,649,2026-10-09,Delivered,21,Nina Bell,London,11,Wide-Leg Trousers,Trousers,2,260,520,200,320
+932,650,2026-10-09,Delivered,120,Leo Moss,NYC,10,Pearl Necklace,Accessories,1,180,180,60,120
+933,651,2026-10-09,Delivered,94,Kian Rowe,Milan,1,Aura Silk Dress,Dresses,1,430,430,190,240
+934,652,2026-10-09,Delivered,52,Tara Blake,London,1,Aura Silk Dress,Dresses,1,430,430,190,240
+935,652,2026-10-09,Delivered,52,Tara Blake,London,2,Linen Blazer,Outerwear,2,290,580,240,340
+936,653,2026-10-10,Delivered,116,Lena Sloan,Milan,2,Linen Blazer,Outerwear,2,290,580,240,340
+937,654,2026-10-10,Cancelled,3,Maya Reed,London,3,Gold Earrings,Accessories,1,250,250,80,170
+938,655,2026-10-10,Delivered,87,Arlo Rowe,Milan,3,Gold Earrings,Accessories,1,250,250,80,170
+939,656,2026-10-10,Delivered,30,Omar Moss,Paris,12,Silk Scarf,Accessories,1,95,95,30,65
+940,657,2026-10-11,Delivered,24,Nina Frost,Paris,8,Satin Slip Top,Tops,2,140,280,100,180
+941,657,2026-10-11,Delivered,24,Nina Frost,Paris,3,Gold Earrings,Accessories,1,250,250,80,170
+942,657,2026-10-11,Delivered,24,Nina Frost,Paris,4,Cashmere Knit,Knitwear,1,365,365,150,215
+943,658,2026-10-11,Delivered,105,Liam Marsh,Paris,8,Satin Slip Top,Tops,1,140,140,50,90
+944,659,2026-10-11,Delivered,19,Nina Knox,London,8,Satin Slip Top,Tops,2,140,280,100,180
+945,659,2026-10-11,Delivered,19,Nina Knox,London,1,Aura Silk Dress,Dresses,1,430,430,190,240
+946,660,2026-10-11,Delivered,13,Leila Bell,NYC,4,Cashmere Knit,Knitwear,1,365,365,150,215
+947,661,2026-10-12,Delivered,10,Dana Bell,Paris,8,Satin Slip Top,Tops,1,140,140,50,90
+948,661,2026-10-12,Delivered,10,Dana Bell,Paris,1,Aura Silk Dress,Dresses,1,430,430,190,240
+949,661,2026-10-12,Delivered,10,Dana Bell,Paris,2,Linen Blazer,Outerwear,1,290,290,120,170
+950,662,2026-10-12,Delivered,84,Noah Hale,Paris,8,Satin Slip Top,Tops,1,140,140,50,90
+951,662,2026-10-12,Delivered,84,Noah Hale,Paris,2,Linen Blazer,Outerwear,1,290,290,120,170
+952,662,2026-10-12,Delivered,84,Noah Hale,Paris,5,Structured Bag,Bags,1,480,480,210,270
+953,663,2026-10-13,Delivered,6,Clara Cole,London,8,Satin Slip Top,Tops,1,140,140,50,90
+954,663,2026-10-13,Delivered,6,Clara Cole,London,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+955,663,2026-10-13,Delivered,6,Clara Cole,London,5,Structured Bag,Bags,1,480,480,210,270
+956,664,2026-10-13,Delivered,7,Isla Vale,NYC,4,Cashmere Knit,Knitwear,1,365,365,150,215
+957,665,2026-10-13,Delivered,37,Lena Park,London,10,Pearl Necklace,Accessories,1,180,180,60,120
+958,665,2026-10-13,Delivered,37,Lena Park,London,3,Gold Earrings,Accessories,1,250,250,80,170
+959,666,2026-10-14,Delivered,94,Kian Rowe,Milan,1,Aura Silk Dress,Dresses,1,430,430,190,240
+960,667,2026-10-14,Delivered,9,Isla Frost,London,2,Linen Blazer,Outerwear,1,290,290,120,170
+961,668,2026-10-15,Delivered,147,Theo Hart,Berlin,3,Gold Earrings,Accessories,1,250,250,80,170
+962,669,2026-10-16,Delivered,94,Kian Rowe,Milan,8,Satin Slip Top,Tops,1,140,140,50,90
+963,670,2026-10-16,Delivered,80,Liam Cole,NYC,1,Aura Silk Dress,Dresses,1,430,430,190,240
+964,670,2026-10-16,Delivered,80,Liam Cole,NYC,10,Pearl Necklace,Accessories,1,180,180,60,120
+965,670,2026-10-16,Delivered,80,Liam Cole,NYC,4,Cashmere Knit,Knitwear,1,365,365,150,215
+966,671,2026-10-16,Delivered,33,Isla Bell,Milan,4,Cashmere Knit,Knitwear,1,365,365,150,215
+967,671,2026-10-16,Delivered,33,Isla Bell,Milan,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+968,672,2026-10-16,Delivered,3,Maya Reed,London,2,Linen Blazer,Outerwear,1,290,290,120,170
+969,673,2026-10-16,Delivered,24,Nina Frost,Paris,2,Linen Blazer,Outerwear,1,290,290,120,170
+970,673,2026-10-16,Delivered,24,Nina Frost,Paris,10,Pearl Necklace,Accessories,1,180,180,60,120
+971,674,2026-10-17,Delivered,12,Kian Quinn,NYC,5,Structured Bag,Bags,1,480,480,210,270
+972,675,2026-10-17,Delivered,30,Omar Moss,Paris,5,Structured Bag,Bags,1,480,480,210,270
+973,676,2026-10-17,Delivered,1,Eli Cole,London,8,Satin Slip Top,Tops,1,140,140,50,90
+974,676,2026-10-17,Delivered,1,Eli Cole,London,2,Linen Blazer,Outerwear,1,290,290,120,170
+975,676,2026-10-17,Delivered,1,Eli Cole,London,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+976,677,2026-10-17,Delivered,116,Lena Sloan,Milan,1,Aura Silk Dress,Dresses,1,430,430,190,240
+977,677,2026-10-17,Delivered,116,Lena Sloan,Milan,2,Linen Blazer,Outerwear,1,290,290,120,170
+978,677,2026-10-17,Delivered,116,Lena Sloan,Milan,12,Silk Scarf,Accessories,1,95,95,30,65
+979,678,2026-10-18,Delivered,17,Ravi Rowe,Milan,1,Aura Silk Dress,Dresses,1,430,430,190,240
+980,678,2026-10-18,Delivered,17,Ravi Rowe,Milan,12,Silk Scarf,Accessories,1,95,95,30,65
+981,679,2026-10-18,Delivered,22,Lena Vale,Milan,6,Wool Trench Coat,Outerwear,1,620,620,280,340
+982,680,2026-10-19,Delivered,87,Arlo Rowe,Milan,4,Cashmere Knit,Knitwear,1,365,365,150,215
+983,681,2026-10-19,Delivered,97,Mira Vale,Berlin,3,Gold Earrings,Accessories,2,250,500,160,340
+984,682,2026-10-19,Delivered,9,Isla Frost,London,2,Linen Blazer,Outerwear,1,290,290,120,170
+985,682,2026-10-19,Delivered,9,Isla Frost,London,10,Pearl Necklace,Accessories,1,180,180,60,120
+986,682,2026-10-19,Delivered,9,Isla Frost,London,5,Structured Bag,Bags,1,480,480,210,270
+987,683,2026-10-20,Delivered,105,Liam Marsh,Paris,3,Gold Earrings,Accessories,1,250,250,80,170
+988,684,2026-10-20,Delivered,18,Anya Rhodes,Milan,2,Linen Blazer,Outerwear,1,290,290,120,170
+989,685,2026-10-20,Delivered,42,Kira Park,London,12,Silk Scarf,Accessories,2,95,190,60,130
+990,686,2026-10-21,Delivered,126,Mira Shaw,Milan,2,Linen Blazer,Outerwear,1,290,290,120,170
+991,686,2026-10-21,Delivered,126,Mira Shaw,Milan,12,Silk Scarf,Accessories,2,95,190,60,130
+992,687,2026-10-21,Delivered,116,Lena Sloan,Milan,4,Cashmere Knit,Knitwear,1,365,365,150,215
+993,687,2026-10-21,Delivered,116,Lena Sloan,Milan,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+994,688,2026-10-21,Delivered,82,Mira Rowe,London,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+995,689,2026-10-22,Delivered,128,Vera Vale,Paris,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+996,690,2026-10-22,Delivered,25,Ines Hart,Paris,2,Linen Blazer,Outerwear,2,290,580,240,340
+997,691,2026-10-22,Delivered,13,Leila Bell,NYC,8,Satin Slip Top,Tops,1,140,140,50,90
+998,692,2026-10-22,Delivered,15,Nina Cole,Berlin,9,Leather Loafers,Footwear,1,340,340,140,200
+999,692,2026-10-22,Delivered,15,Nina Cole,Berlin,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+1000,693,2026-10-22,Cancelled,2,Liam Park,London,9,Leather Loafers,Footwear,1,340,340,140,200
+1001,694,2026-10-22,Delivered,105,Liam Marsh,Paris,8,Satin Slip Top,Tops,1,140,140,50,90
+1002,695,2026-10-23,Delivered,3,Maya Reed,London,1,Aura Silk Dress,Dresses,1,430,430,190,240
+1003,696,2026-10-23,Delivered,148,Elara Sloan,London,2,Linen Blazer,Outerwear,1,290,290,120,170
+1004,696,2026-10-23,Delivered,148,Elara Sloan,London,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+1005,697,2026-10-23,Delivered,15,Nina Cole,Berlin,2,Linen Blazer,Outerwear,1,290,290,120,170
+1006,697,2026-10-23,Delivered,15,Nina Cole,Berlin,3,Gold Earrings,Accessories,1,250,250,80,170
+1007,697,2026-10-23,Delivered,15,Nina Cole,Berlin,12,Silk Scarf,Accessories,1,95,95,30,65
+1008,698,2026-10-23,Delivered,11,Liam Shaw,Milan,2,Linen Blazer,Outerwear,1,290,290,120,170
+1009,698,2026-10-23,Delivered,11,Liam Shaw,Milan,5,Structured Bag,Bags,1,480,480,210,270
+1010,699,2026-10-23,Delivered,18,Anya Rhodes,Milan,10,Pearl Necklace,Accessories,1,180,180,60,120
+1011,699,2026-10-23,Delivered,18,Anya Rhodes,Milan,3,Gold Earrings,Accessories,1,250,250,80,170
+1012,700,2026-10-24,Delivered,9,Isla Frost,London,8,Satin Slip Top,Tops,1,140,140,50,90
+1013,701,2026-10-24,Delivered,14,Dana Blake,NYC,3,Gold Earrings,Accessories,1,250,250,80,170
+1014,702,2026-10-24,Delivered,77,Alina Quinn,Berlin,2,Linen Blazer,Outerwear,2,290,580,240,340
+1015,702,2026-10-24,Delivered,77,Alina Quinn,Berlin,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+1016,703,2026-10-25,Cancelled,3,Maya Reed,London,6,Wool Trench Coat,Outerwear,2,620,1240,560,680
+1017,704,2026-10-25,Delivered,8,Dana Cole,Milan,10,Pearl Necklace,Accessories,1,180,180,60,120
+1018,705,2026-10-25,Delivered,94,Kian Rowe,Milan,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+1019,705,2026-10-25,Delivered,94,Kian Rowe,Milan,12,Silk Scarf,Accessories,1,95,95,30,65
+1020,706,2026-10-25,Delivered,8,Dana Cole,Milan,8,Satin Slip Top,Tops,1,140,140,50,90
+1021,706,2026-10-25,Delivered,8,Dana Cole,Milan,2,Linen Blazer,Outerwear,1,290,290,120,170
+1022,707,2026-10-26,Delivered,84,Noah Hale,Paris,8,Satin Slip Top,Tops,1,140,140,50,90
+1023,707,2026-10-26,Delivered,84,Noah Hale,Paris,3,Gold Earrings,Accessories,1,250,250,80,170
+1024,708,2026-10-26,Delivered,129,Clara Marsh,Milan,1,Aura Silk Dress,Dresses,1,430,430,190,240
+1025,709,2026-10-26,Delivered,23,Omar Blake,Milan,10,Pearl Necklace,Accessories,1,180,180,60,120
+1026,710,2026-10-26,Delivered,95,Ravi Knox,NYC,6,Wool Trench Coat,Outerwear,1,620,620,280,340
+1027,711,2026-10-26,Delivered,7,Isla Vale,NYC,4,Cashmere Knit,Knitwear,2,365,730,300,430
+1028,712,2026-10-26,Delivered,73,Ines Reed,NYC,2,Linen Blazer,Outerwear,1,290,290,120,170
+1029,713,2026-10-26,Delivered,10,Dana Bell,Paris,3,Gold Earrings,Accessories,1,250,250,80,170
+1030,714,2026-10-27,Delivered,20,Ines Cole,Paris,2,Linen Blazer,Outerwear,1,290,290,120,170
+1031,714,2026-10-27,Delivered,20,Ines Cole,Paris,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+1032,715,2026-10-27,Delivered,6,Clara Cole,London,1,Aura Silk Dress,Dresses,2,430,860,380,480
+1033,715,2026-10-27,Delivered,6,Clara Cole,London,3,Gold Earrings,Accessories,1,250,250,80,170
+1034,716,2026-10-27,Cancelled,8,Dana Cole,Milan,3,Gold Earrings,Accessories,1,250,250,80,170
+1035,717,2026-10-27,Delivered,1,Eli Cole,London,4,Cashmere Knit,Knitwear,1,365,365,150,215
+1036,718,2026-10-27,Delivered,12,Kian Quinn,NYC,10,Pearl Necklace,Accessories,1,180,180,60,120
+1037,718,2026-10-27,Delivered,12,Kian Quinn,NYC,5,Structured Bag,Bags,1,480,480,210,270
+1038,719,2026-10-28,Cancelled,89,Kian Hale,Berlin,9,Leather Loafers,Footwear,1,340,340,140,200
+1039,720,2026-10-28,Delivered,14,Dana Blake,NYC,8,Satin Slip Top,Tops,2,140,280,100,180
+1040,720,2026-10-28,Delivered,14,Dana Blake,NYC,2,Linen Blazer,Outerwear,1,290,290,120,170
+1041,721,2026-10-28,Delivered,96,Sofia Hart,Paris,9,Leather Loafers,Footwear,1,340,340,140,200
+1042,722,2026-10-28,Delivered,94,Kian Rowe,Milan,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+1043,722,2026-10-28,Delivered,94,Kian Rowe,Milan,5,Structured Bag,Bags,1,480,480,210,270
+1044,723,2026-10-29,Delivered,96,Sofia Hart,Paris,3,Gold Earrings,Accessories,1,250,250,80,170
+1045,724,2026-10-29,Delivered,126,Mira Shaw,Milan,10,Pearl Necklace,Accessories,2,180,360,120,240
+1046,725,2026-10-30,Delivered,45,Liam Lowe,London,10,Pearl Necklace,Accessories,1,180,180,60,120
+1047,726,2026-10-30,Delivered,123,Theo Knox,Paris,7,Pleated Midi Skirt,Skirts,2,210,420,160,260
+1048,727,2026-10-30,Delivered,11,Liam Shaw,Milan,12,Silk Scarf,Accessories,1,95,95,30,65
+1049,728,2026-10-31,Delivered,2,Liam Park,London,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+1050,728,2026-10-31,Delivered,2,Liam Park,London,4,Cashmere Knit,Knitwear,1,365,365,150,215
+1051,729,2026-10-31,Delivered,7,Isla Vale,NYC,9,Leather Loafers,Footwear,1,340,340,140,200
+1052,730,2026-10-31,Delivered,15,Nina Cole,Berlin,4,Cashmere Knit,Knitwear,1,365,365,150,215
+1053,731,2026-10-31,Delivered,73,Ines Reed,NYC,10,Pearl Necklace,Accessories,1,180,180,60,120
+1054,731,2026-10-31,Delivered,73,Ines Reed,NYC,3,Gold Earrings,Accessories,2,250,500,160,340
+1055,732,2026-11-01,Delivered,20,Ines Cole,Paris,2,Linen Blazer,Outerwear,1,290,290,120,170
+1056,732,2026-11-01,Delivered,20,Ines Cole,Paris,6,Wool Trench Coat,Outerwear,1,620,620,280,340
+1057,733,2026-11-01,Delivered,148,Elara Sloan,London,2,Linen Blazer,Outerwear,1,290,290,120,170
+1058,734,2026-11-02,Delivered,17,Ravi Rowe,Milan,8,Satin Slip Top,Tops,1,140,140,50,90
+1059,735,2026-11-02,Delivered,28,Elara Cole,Berlin,1,Aura Silk Dress,Dresses,1,430,430,190,240
+1060,735,2026-11-02,Delivered,28,Elara Cole,Berlin,12,Silk Scarf,Accessories,1,95,95,30,65
+1061,735,2026-11-02,Delivered,28,Elara Cole,Berlin,6,Wool Trench Coat,Outerwear,1,620,620,280,340
+1062,736,2026-11-02,Delivered,16,Sofia Marsh,Milan,4,Cashmere Knit,Knitwear,1,365,365,150,215
+1063,737,2026-11-02,Cancelled,88,Sofia Quinn,NYC,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+1064,738,2026-11-03,Delivered,12,Kian Quinn,NYC,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+1065,739,2026-11-03,Delivered,109,Eli Blake,Paris,4,Cashmere Knit,Knitwear,1,365,365,150,215
+1066,740,2026-11-04,Delivered,126,Mira Shaw,Milan,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+1067,741,2026-11-04,Delivered,38,Dana Hale,Berlin,10,Pearl Necklace,Accessories,1,180,180,60,120
+1068,742,2026-11-04,Delivered,68,Liam Rhodes,Paris,1,Aura Silk Dress,Dresses,1,430,430,190,240
+1069,742,2026-11-04,Delivered,68,Liam Rhodes,Paris,9,Leather Loafers,Footwear,1,340,340,140,200
+1070,743,2026-11-04,Delivered,49,Eli Rowe,Paris,2,Linen Blazer,Outerwear,1,290,290,120,170
+1071,743,2026-11-04,Delivered,49,Eli Rowe,Paris,12,Silk Scarf,Accessories,1,95,95,30,65
+1072,744,2026-11-05,Delivered,108,Anya Hale,Paris,9,Leather Loafers,Footwear,2,340,680,280,400
+1073,745,2026-11-05,Cancelled,21,Nina Bell,London,1,Aura Silk Dress,Dresses,1,430,430,190,240
+1074,746,2026-11-05,Delivered,96,Sofia Hart,Paris,12,Silk Scarf,Accessories,1,95,95,30,65
+1075,746,2026-11-05,Delivered,96,Sofia Hart,Paris,6,Wool Trench Coat,Outerwear,1,620,620,280,340
+1076,747,2026-11-06,Delivered,6,Clara Cole,London,6,Wool Trench Coat,Outerwear,1,620,620,280,340
+1077,747,2026-11-06,Delivered,6,Clara Cole,London,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+1078,748,2026-11-06,Delivered,14,Dana Blake,NYC,2,Linen Blazer,Outerwear,1,290,290,120,170
+1079,749,2026-11-06,Delivered,145,Elara Park,London,9,Leather Loafers,Footwear,1,340,340,140,200
+1080,750,2026-11-07,Cancelled,16,Sofia Marsh,Milan,5,Structured Bag,Bags,1,480,480,210,270
+1081,750,2026-11-07,Cancelled,16,Sofia Marsh,Milan,6,Wool Trench Coat,Outerwear,1,620,620,280,340
+1082,750,2026-11-07,Cancelled,16,Sofia Marsh,Milan,7,Pleated Midi Skirt,Skirts,2,210,420,160,260
+1083,751,2026-11-07,Delivered,25,Ines Hart,Paris,9,Leather Loafers,Footwear,1,340,340,140,200
+1084,752,2026-11-08,Delivered,137,Dana Shaw,NYC,4,Cashmere Knit,Knitwear,1,365,365,150,215
+1085,753,2026-11-08,Delivered,8,Dana Cole,Milan,1,Aura Silk Dress,Dresses,1,430,430,190,240
+1086,753,2026-11-08,Delivered,8,Dana Cole,Milan,12,Silk Scarf,Accessories,1,95,95,30,65
+1087,754,2026-11-08,Cancelled,145,Elara Park,London,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+1088,755,2026-11-08,Delivered,138,Lena Hart,NYC,4,Cashmere Knit,Knitwear,1,365,365,150,215
+1089,756,2026-11-08,Delivered,2,Liam Park,London,11,Wide-Leg Trousers,Trousers,2,260,520,200,320
+1090,757,2026-11-08,Delivered,48,Tara Bell,NYC,12,Silk Scarf,Accessories,1,95,95,30,65
+1091,757,2026-11-08,Delivered,48,Tara Bell,NYC,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+1092,758,2026-11-08,Delivered,9,Isla Frost,London,2,Linen Blazer,Outerwear,1,290,290,120,170
+1093,759,2026-11-09,Delivered,28,Elara Cole,Berlin,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+1094,760,2026-11-09,Delivered,10,Dana Bell,Paris,8,Satin Slip Top,Tops,1,140,140,50,90
+1095,760,2026-11-09,Delivered,10,Dana Bell,Paris,4,Cashmere Knit,Knitwear,1,365,365,150,215
+1096,761,2026-11-09,Delivered,94,Kian Rowe,Milan,1,Aura Silk Dress,Dresses,1,430,430,190,240
+1097,761,2026-11-09,Delivered,94,Kian Rowe,Milan,2,Linen Blazer,Outerwear,1,290,290,120,170
+1098,761,2026-11-09,Delivered,94,Kian Rowe,Milan,4,Cashmere Knit,Knitwear,1,365,365,150,215
+1099,762,2026-11-09,Delivered,13,Leila Bell,NYC,1,Aura Silk Dress,Dresses,1,430,430,190,240
+1100,763,2026-11-09,Delivered,2,Liam Park,London,5,Structured Bag,Bags,1,480,480,210,270
+1101,764,2026-11-10,Delivered,80,Liam Cole,NYC,1,Aura Silk Dress,Dresses,1,430,430,190,240
+1102,764,2026-11-10,Delivered,80,Liam Cole,NYC,4,Cashmere Knit,Knitwear,1,365,365,150,215
+1103,764,2026-11-10,Delivered,80,Liam Cole,NYC,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+1104,765,2026-11-10,Delivered,9,Isla Frost,London,1,Aura Silk Dress,Dresses,1,430,430,190,240
+1105,765,2026-11-10,Delivered,9,Isla Frost,London,2,Linen Blazer,Outerwear,1,290,290,120,170
+1106,766,2026-11-10,Cancelled,85,Arlo Ford,NYC,9,Leather Loafers,Footwear,1,340,340,140,200
+1107,766,2026-11-10,Cancelled,85,Arlo Ford,NYC,10,Pearl Necklace,Accessories,2,180,360,120,240
+1108,766,2026-11-10,Cancelled,85,Arlo Ford,NYC,3,Gold Earrings,Accessories,1,250,250,80,170
+1109,767,2026-11-11,Delivered,62,Eli Park,London,2,Linen Blazer,Outerwear,1,290,290,120,170
+1110,768,2026-11-11,Delivered,37,Lena Park,London,2,Linen Blazer,Outerwear,1,290,290,120,170
+1111,768,2026-11-11,Delivered,37,Lena Park,London,3,Gold Earrings,Accessories,1,250,250,80,170
+1112,769,2026-11-11,Delivered,143,Noor Cole,NYC,8,Satin Slip Top,Tops,1,140,140,50,90
+1113,769,2026-11-11,Delivered,143,Noor Cole,NYC,10,Pearl Necklace,Accessories,1,180,180,60,120
+1114,770,2026-11-12,Delivered,138,Lena Hart,NYC,2,Linen Blazer,Outerwear,1,290,290,120,170
+1115,770,2026-11-12,Delivered,138,Lena Hart,NYC,3,Gold Earrings,Accessories,1,250,250,80,170
+1116,770,2026-11-12,Delivered,138,Lena Hart,NYC,12,Silk Scarf,Accessories,1,95,95,30,65
+1117,771,2026-11-13,Delivered,17,Ravi Rowe,Milan,1,Aura Silk Dress,Dresses,1,430,430,190,240
+1118,772,2026-11-13,Delivered,20,Ines Cole,Paris,5,Structured Bag,Bags,1,480,480,210,270
+1119,773,2026-11-13,Delivered,19,Nina Knox,London,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+1120,774,2026-11-13,Delivered,15,Nina Cole,Berlin,5,Structured Bag,Bags,1,480,480,210,270
+1121,775,2026-11-13,Delivered,97,Mira Vale,Berlin,1,Aura Silk Dress,Dresses,1,430,430,190,240
+1122,776,2026-11-13,Delivered,32,Rhea Hart,Paris,2,Linen Blazer,Outerwear,1,290,290,120,170
+1123,777,2026-11-14,Delivered,2,Liam Park,London,8,Satin Slip Top,Tops,1,140,140,50,90
+1124,777,2026-11-14,Delivered,2,Liam Park,London,10,Pearl Necklace,Accessories,1,180,180,60,120
+1125,778,2026-11-14,Delivered,22,Lena Vale,Milan,1,Aura Silk Dress,Dresses,1,430,430,190,240
+1126,778,2026-11-14,Delivered,22,Lena Vale,Milan,2,Linen Blazer,Outerwear,1,290,290,120,170
+1127,779,2026-11-14,Delivered,3,Maya Reed,London,9,Leather Loafers,Footwear,1,340,340,140,200
+1128,780,2026-11-14,Delivered,17,Ravi Rowe,Milan,2,Linen Blazer,Outerwear,1,290,290,120,170
+1129,781,2026-11-15,Delivered,34,Alina Shaw,London,4,Cashmere Knit,Knitwear,1,365,365,150,215
+1130,782,2026-11-15,Delivered,22,Lena Vale,Milan,10,Pearl Necklace,Accessories,1,180,180,60,120
+1131,782,2026-11-15,Delivered,22,Lena Vale,Milan,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+1132,783,2026-11-15,Delivered,115,Anya Ford,London,4,Cashmere Knit,Knitwear,1,365,365,150,215
+1133,784,2026-11-16,Delivered,81,Finn Rowe,London,12,Silk Scarf,Accessories,1,95,95,30,65
+1134,785,2026-11-16,Delivered,148,Elara Sloan,London,7,Pleated Midi Skirt,Skirts,2,210,420,160,260
+1135,786,2026-11-16,Delivered,12,Kian Quinn,NYC,3,Gold Earrings,Accessories,1,250,250,80,170
+1136,787,2026-11-16,Delivered,24,Nina Frost,Paris,1,Aura Silk Dress,Dresses,1,430,430,190,240
+1137,787,2026-11-16,Delivered,24,Nina Frost,Paris,3,Gold Earrings,Accessories,2,250,500,160,340
+1138,788,2026-11-17,Delivered,145,Elara Park,London,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+1139,789,2026-11-17,Delivered,18,Anya Rhodes,Milan,12,Silk Scarf,Accessories,1,95,95,30,65
+1140,789,2026-11-17,Delivered,18,Anya Rhodes,Milan,5,Structured Bag,Bags,2,480,960,420,540
+1141,790,2026-11-17,Cancelled,38,Dana Hale,Berlin,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+1142,791,2026-11-17,Cancelled,11,Liam Shaw,Milan,8,Satin Slip Top,Tops,1,140,140,50,90
+1143,792,2026-11-18,Delivered,13,Leila Bell,NYC,6,Wool Trench Coat,Outerwear,1,620,620,280,340
+1144,793,2026-11-18,Delivered,109,Eli Blake,Paris,1,Aura Silk Dress,Dresses,1,430,430,190,240
+1145,793,2026-11-18,Delivered,109,Eli Blake,Paris,5,Structured Bag,Bags,1,480,480,210,270
+1146,794,2026-11-18,Delivered,102,Nina Rhodes,London,4,Cashmere Knit,Knitwear,1,365,365,150,215
+1147,795,2026-11-19,Shipped,15,Nina Cole,Berlin,8,Satin Slip Top,Tops,1,140,140,50,90
+1148,796,2026-11-19,Shipped,134,Nina Lowe,London,3,Gold Earrings,Accessories,2,250,500,160,340
+1149,797,2026-11-19,Delivered,6,Clara Cole,London,5,Structured Bag,Bags,1,480,480,210,270
+1150,798,2026-11-20,Shipped,116,Lena Sloan,Milan,9,Leather Loafers,Footwear,1,340,340,140,200
+1151,798,2026-11-20,Shipped,116,Lena Sloan,Milan,2,Linen Blazer,Outerwear,1,290,290,120,170
+1152,798,2026-11-20,Shipped,116,Lena Sloan,Milan,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+1153,799,2026-11-20,Delivered,69,Mira Reed,Paris,10,Pearl Necklace,Accessories,1,180,180,60,120
+1154,800,2026-11-20,Delivered,25,Ines Hart,Paris,2,Linen Blazer,Outerwear,1,290,290,120,170
+1155,801,2026-11-20,Shipped,72,Elara Knox,Paris,10,Pearl Necklace,Accessories,1,180,180,60,120
+1156,801,2026-11-20,Shipped,72,Elara Knox,Paris,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+1157,802,2026-11-20,Shipped,2,Liam Park,London,8,Satin Slip Top,Tops,1,140,140,50,90
+1158,803,2026-11-21,Delivered,108,Anya Hale,Paris,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+1159,804,2026-11-21,Paid,11,Liam Shaw,Milan,2,Linen Blazer,Outerwear,1,290,290,120,170
+1160,805,2026-11-21,Cancelled,3,Maya Reed,London,10,Pearl Necklace,Accessories,1,180,180,60,120
+1161,806,2026-11-22,Delivered,3,Maya Reed,London,12,Silk Scarf,Accessories,1,95,95,30,65
+1162,806,2026-11-22,Delivered,3,Maya Reed,London,5,Structured Bag,Bags,1,480,480,210,270
+1163,807,2026-11-22,Shipped,140,Finn Ford,Berlin,1,Aura Silk Dress,Dresses,1,430,430,190,240
+1164,808,2026-11-23,Delivered,65,Kian Blake,London,8,Satin Slip Top,Tops,2,140,280,100,180
+1165,808,2026-11-23,Delivered,65,Kian Blake,London,4,Cashmere Knit,Knitwear,2,365,730,300,430
+1166,809,2026-11-23,Delivered,78,Isla Quinn,Paris,1,Aura Silk Dress,Dresses,1,430,430,190,240
+1167,809,2026-11-23,Delivered,78,Isla Quinn,Paris,9,Leather Loafers,Footwear,1,340,340,140,200
+1168,810,2026-11-23,Delivered,87,Arlo Rowe,Milan,1,Aura Silk Dress,Dresses,1,430,430,190,240
+1169,811,2026-11-23,Delivered,53,Finn Vale,NYC,3,Gold Earrings,Accessories,1,250,250,80,170
+1170,812,2026-11-24,Delivered,19,Nina Knox,London,8,Satin Slip Top,Tops,1,140,140,50,90
+1171,812,2026-11-24,Delivered,19,Nina Knox,London,12,Silk Scarf,Accessories,1,95,95,30,65
+1172,813,2026-11-24,Delivered,17,Ravi Rowe,Milan,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+1173,814,2026-11-24,Delivered,121,Finn Quinn,NYC,1,Aura Silk Dress,Dresses,1,430,430,190,240
+1174,815,2026-11-25,Delivered,77,Alina Quinn,Berlin,10,Pearl Necklace,Accessories,2,180,360,120,240
+1175,816,2026-11-25,Shipped,109,Eli Blake,Paris,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+1176,817,2026-11-25,Shipped,71,Vera Marsh,Berlin,4,Cashmere Knit,Knitwear,1,365,365,150,215
+1177,818,2026-11-25,Delivered,16,Sofia Marsh,Milan,8,Satin Slip Top,Tops,2,140,280,100,180
+1178,819,2026-11-25,Delivered,16,Sofia Marsh,Milan,12,Silk Scarf,Accessories,2,95,190,60,130
+1179,820,2026-11-26,Delivered,6,Clara Cole,London,5,Structured Bag,Bags,1,480,480,210,270
+1180,821,2026-11-26,Delivered,62,Eli Park,London,9,Leather Loafers,Footwear,1,340,340,140,200
+1181,822,2026-11-26,Shipped,103,Tara Hart,NYC,1,Aura Silk Dress,Dresses,1,430,430,190,240
+1182,822,2026-11-26,Shipped,103,Tara Hart,NYC,6,Wool Trench Coat,Outerwear,1,620,620,280,340
+1183,823,2026-11-27,Shipped,85,Arlo Ford,NYC,1,Aura Silk Dress,Dresses,1,430,430,190,240
+1184,823,2026-11-27,Shipped,85,Arlo Ford,NYC,5,Structured Bag,Bags,1,480,480,210,270
+1185,824,2026-11-27,Processing,11,Liam Shaw,Milan,2,Linen Blazer,Outerwear,1,290,290,120,170
+1186,825,2026-11-27,Shipped,33,Isla Bell,Milan,1,Aura Silk Dress,Dresses,1,430,430,190,240
+1187,825,2026-11-27,Shipped,33,Isla Bell,Milan,4,Cashmere Knit,Knitwear,1,365,365,150,215
+1188,825,2026-11-27,Shipped,33,Isla Bell,Milan,7,Pleated Midi Skirt,Skirts,2,210,420,160,260
+1189,826,2026-11-27,Shipped,96,Sofia Hart,Paris,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+1190,827,2026-11-28,Processing,75,Leila Knox,Milan,10,Pearl Necklace,Accessories,1,180,180,60,120
+1191,827,2026-11-28,Processing,75,Leila Knox,Milan,3,Gold Earrings,Accessories,1,250,250,80,170
+1192,827,2026-11-28,Processing,75,Leila Knox,Milan,5,Structured Bag,Bags,1,480,480,210,270
+1193,828,2026-11-28,Cancelled,10,Dana Bell,Paris,4,Cashmere Knit,Knitwear,1,365,365,150,215
+1194,828,2026-11-28,Cancelled,10,Dana Bell,Paris,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+1195,829,2026-11-28,Paid,3,Maya Reed,London,12,Silk Scarf,Accessories,1,95,95,30,65
+1196,830,2026-11-29,Shipped,90,Finn Shaw,Milan,9,Leather Loafers,Footwear,1,340,340,140,200
+1197,830,2026-11-29,Shipped,90,Finn Shaw,Milan,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+1198,831,2026-11-29,Shipped,5,Leo Hart,Milan,8,Satin Slip Top,Tops,2,140,280,100,180
+1199,831,2026-11-29,Shipped,5,Leo Hart,Milan,9,Leather Loafers,Footwear,2,340,680,280,400
+1200,831,2026-11-29,Shipped,5,Leo Hart,Milan,6,Wool Trench Coat,Outerwear,1,620,620,280,340
+1201,832,2026-11-29,Paid,142,Maya Hale,London,6,Wool Trench Coat,Outerwear,1,620,620,280,340
+1202,833,2026-11-30,Processing,5,Leo Hart,Milan,2,Linen Blazer,Outerwear,1,290,290,120,170
+1203,834,2026-11-30,Processing,4,Anya Park,NYC,3,Gold Earrings,Accessories,1,250,250,80,170
+1204,835,2026-11-30,Processing,7,Isla Vale,NYC,1,Aura Silk Dress,Dresses,1,430,430,190,240
+1205,836,2026-11-30,Processing,146,Sofia Vale,Milan,11,Wide-Leg Trousers,Trousers,1,260,260,100,160
+1206,837,2026-11-30,Cancelled,83,Omar Cole,London,3,Gold Earrings,Accessories,1,250,250,80,170
+1207,838,2026-12-01,Processing,61,Anya Lane,London,3,Gold Earrings,Accessories,1,250,250,80,170
+1208,839,2026-12-01,Paid,93,Mira Blake,Milan,2,Linen Blazer,Outerwear,1,290,290,120,170
+1209,840,2026-12-01,Paid,29,Rhea Quinn,Milan,3,Gold Earrings,Accessories,1,250,250,80,170
+1210,841,2026-12-01,Processing,109,Eli Blake,Paris,3,Gold Earrings,Accessories,1,250,250,80,170
+1211,842,2026-12-01,Processing,95,Ravi Knox,NYC,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+1212,843,2026-12-02,Shipped,91,Leo Blake,Milan,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
+1213,844,2026-12-02,Cancelled,34,Alina Shaw,London,1,Aura Silk Dress,Dresses,2,430,860,380,480
+1214,845,2026-12-02,Cancelled,2,Liam Park,London,8,Satin Slip Top,Tops,1,140,140,50,90
+1215,845,2026-12-02,Cancelled,2,Liam Park,London,5,Structured Bag,Bags,1,480,480,210,270
+1216,846,2026-12-03,Shipped,9,Isla Frost,London,12,Silk Scarf,Accessories,1,95,95,30,65
+1217,847,2026-12-03,Paid,126,Mira Shaw,Milan,4,Cashmere Knit,Knitwear,1,365,365,150,215
+1218,847,2026-12-03,Paid,126,Mira Shaw,Milan,7,Pleated Midi Skirt,Skirts,1,210,210,80,130
